@@ -1,0 +1,7727 @@
+{
+  "vocab": [
+    {
+      "jp": "赴く",
+      "read": "おもむく",
+      "zh": "前往、奔赴",
+      "en": "to go, proceed to",
+      "ex": "現場に赴く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "覆す",
+      "read": "くつがえす",
+      "zh": "推翻、顛覆",
+      "en": "to overturn, overthrow",
+      "ex": "判決を覆す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "欺く",
+      "read": "あざむく",
+      "zh": "欺騙",
+      "en": "to deceive, cheat",
+      "ex": "人を欺く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "促す",
+      "read": "うながす",
+      "zh": "催促、促進",
+      "en": "to urge, prompt",
+      "ex": "行動を促す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "潤う",
+      "read": "うるおう",
+      "zh": "滋潤、潤澤",
+      "en": "to be moistened, benefit",
+      "ex": "経済が潤う",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "脅かす",
+      "read": "おびやかす",
+      "zh": "威脅、脅迫",
+      "en": "to threaten, menace",
+      "ex": "安全を脅かす",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "妨げる",
+      "read": "さまたげる",
+      "zh": "妨礙、阻礙",
+      "en": "to hinder, obstruct",
+      "ex": "進行を妨げる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "遂げる",
+      "read": "とげる",
+      "zh": "達成、完成",
+      "en": "to accomplish, achieve",
+      "ex": "目的を遂げる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "免れる",
+      "read": "まぬがれる",
+      "zh": "逃脫、免除",
+      "en": "to escape, avoid",
+      "ex": "責任を免れる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "湧く",
+      "read": "わく",
+      "zh": "湧現、湧出",
+      "en": "to well up, gush",
+      "ex": "感情が湧く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "貫く",
+      "read": "つらぬく",
+      "zh": "貫穿、貫徹",
+      "en": "to pierce through, persist",
+      "ex": "信念を貫く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "踏まえる",
+      "read": "ふまえる",
+      "zh": "基於、以…為基礎",
+      "en": "to be based on",
+      "ex": "事実を踏まえる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "損なう",
+      "read": "そこなう",
+      "zh": "損害、損傷",
+      "en": "to damage, harm",
+      "ex": "健康を損なう",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "解く",
+      "read": "とく",
+      "zh": "解開、解決",
+      "en": "to solve, untie",
+      "ex": "問題を解く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "唱える",
+      "read": "となえる",
+      "zh": "倡導、主張",
+      "en": "to advocate, chant",
+      "ex": "改革を唱える",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "捉える",
+      "read": "とらえる",
+      "zh": "抓住、理解",
+      "en": "to catch, grasp",
+      "ex": "本質を捉える",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "やむを得ない",
+      "read": "やむをえない",
+      "zh": "不得不、無可奈何",
+      "en": "unavoidable",
+      "ex": "やむを得ない事情",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "恵む",
+      "read": "めぐむ",
+      "zh": "施惠、賜予",
+      "en": "to give, bless",
+      "ex": "恵まれた環境",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "費やす",
+      "read": "ついやす",
+      "zh": "花費、消耗",
+      "en": "to spend, use up",
+      "ex": "時間を費やす",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "絡む",
+      "read": "からむ",
+      "zh": "纏繞、牽涉",
+      "en": "to get entangled",
+      "ex": "問題が絡む",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "捧げる",
+      "read": "ささげる",
+      "zh": "獻上、奉獻",
+      "en": "to dedicate, offer",
+      "ex": "命を捧げる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "衰える",
+      "read": "おとろえる",
+      "zh": "衰弱、減退",
+      "en": "to weaken, decline",
+      "ex": "体力が衰える",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "鍛える",
+      "read": "きたえる",
+      "zh": "鍛鍊",
+      "en": "to train, forge",
+      "ex": "体を鍛える",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "崩れる",
+      "read": "くずれる",
+      "zh": "崩塌、瓦解",
+      "en": "to collapse, crumble",
+      "ex": "計画が崩れる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "試みる",
+      "read": "こころみる",
+      "zh": "嘗試、試驗",
+      "en": "to attempt, try",
+      "ex": "新しい方法を試みる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "凝らす",
+      "read": "こらす",
+      "zh": "集中、凝聚",
+      "en": "to concentrate, devise",
+      "ex": "工夫を凝らす",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "更ける",
+      "read": "ふける",
+      "zh": "（夜）深了",
+      "en": "to grow late",
+      "ex": "夜が更ける",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "廃れる",
+      "read": "すたれる",
+      "zh": "衰退、廢棄",
+      "en": "to fall out of use",
+      "ex": "習慣が廃れる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "施す",
+      "read": "ほどこす",
+      "zh": "施予、實施",
+      "en": "to give, apply",
+      "ex": "処置を施す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "戒める",
+      "read": "いましめる",
+      "zh": "告誡、戒備",
+      "en": "to warn, admonish",
+      "ex": "部下を戒める",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "遮る",
+      "read": "さえぎる",
+      "zh": "遮斷、阻攔",
+      "en": "to intercept, block",
+      "ex": "光を遮る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "縛る",
+      "read": "しばる",
+      "zh": "綁、束縛",
+      "en": "to tie, bind",
+      "ex": "ルールに縛られる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "揺らぐ",
+      "read": "ゆらぐ",
+      "zh": "動搖、搖曳",
+      "en": "to waver, sway",
+      "ex": "信念が揺らぐ",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "嘆く",
+      "read": "なげく",
+      "zh": "嘆息、悲歎",
+      "en": "to lament, grieve",
+      "ex": "不運を嘆く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "避ける",
+      "read": "さける",
+      "zh": "避開、迴避",
+      "en": "to avoid",
+      "ex": "危険を避ける",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "怠る",
+      "read": "おこたる",
+      "zh": "怠惰、疏忽",
+      "en": "to neglect, be lazy",
+      "ex": "準備を怠る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "紛れる",
+      "read": "まぎれる",
+      "zh": "混雜、分心",
+      "en": "to be mixed up in",
+      "ex": "雑踏に紛れる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "恥じる",
+      "read": "はじる",
+      "zh": "感到羞恥",
+      "en": "to feel ashamed",
+      "ex": "自分の行動を恥じる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "漂う",
+      "read": "ただよう",
+      "zh": "漂浮、瀰漫",
+      "en": "to drift, waft",
+      "ex": "香りが漂う",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "慕う",
+      "read": "したう",
+      "zh": "敬慕、思念",
+      "en": "to yearn for, adore",
+      "ex": "恩師を慕う",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "みなす",
+      "read": "みなす",
+      "zh": "視為、認定",
+      "en": "to regard as",
+      "ex": "合意したとみなす",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "携わる",
+      "read": "たずさわる",
+      "zh": "從事、參與",
+      "en": "to be engaged in",
+      "ex": "教育に携わる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "長ける",
+      "read": "たける",
+      "zh": "擅長、精通",
+      "en": "to excel at",
+      "ex": "交渉に長ける",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "伴う",
+      "read": "ともなう",
+      "zh": "伴隨",
+      "en": "to accompany, involve",
+      "ex": "リスクを伴う",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "凌ぐ",
+      "read": "しのぐ",
+      "zh": "忍受、超越",
+      "en": "to endure, surpass",
+      "ex": "寒さを凌ぐ",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "仰ぐ",
+      "read": "あおぐ",
+      "zh": "仰望、請求",
+      "en": "to look up to, request",
+      "ex": "指導を仰ぐ",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "称える",
+      "read": "たたえる",
+      "zh": "稱讚、讚揚",
+      "en": "to praise, honor",
+      "ex": "功績を称える",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "損ねる",
+      "read": "そこねる",
+      "zh": "損害、錯失",
+      "en": "to miss, damage",
+      "ex": "機嫌を損ねる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "侵す",
+      "read": "おかす",
+      "zh": "侵犯",
+      "en": "to invade, violate",
+      "ex": "プライバシーを侵す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "覆う",
+      "read": "おおう",
+      "zh": "覆蓋",
+      "en": "to cover",
+      "ex": "全体を覆う",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "概念",
+      "read": "がいねん",
+      "zh": "概念",
+      "en": "concept, notion",
+      "ex": "抽象的な概念",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "見解",
+      "read": "けんかい",
+      "zh": "見解、看法",
+      "en": "view, opinion",
+      "ex": "個人の見解",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "根拠",
+      "read": "こんきょ",
+      "zh": "根據",
+      "en": "basis, grounds",
+      "ex": "根拠のない主張",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "対象",
+      "read": "たいしょう",
+      "zh": "對象",
+      "en": "object, target",
+      "ex": "調査の対象",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "傾向",
+      "read": "けいこう",
+      "zh": "傾向",
+      "en": "tendency, trend",
+      "ex": "増加傾向にある",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "規模",
+      "read": "きぼ",
+      "zh": "規模",
+      "en": "scale, scope",
+      "ex": "大規模な計画",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "手段",
+      "read": "しゅだん",
+      "zh": "手段",
+      "en": "means, method",
+      "ex": "解決の手段",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "前提",
+      "read": "ぜんてい",
+      "zh": "前提",
+      "en": "premise, prerequisite",
+      "ex": "前提条件",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "余裕",
+      "read": "よゆう",
+      "zh": "餘裕、寬鬆",
+      "en": "margin, leeway",
+      "ex": "時間的余裕",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "要因",
+      "read": "よういん",
+      "zh": "要因",
+      "en": "factor, cause",
+      "ex": "成功の要因",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "懸案",
+      "read": "けんあん",
+      "zh": "懸案",
+      "en": "pending issue",
+      "ex": "懸案事項",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "対策",
+      "read": "たいさく",
+      "zh": "對策",
+      "en": "countermeasure",
+      "ex": "対策を講じる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "方針",
+      "read": "ほうしん",
+      "zh": "方針",
+      "en": "policy, course",
+      "ex": "基本方針",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "状況",
+      "read": "じょうきょう",
+      "zh": "狀況",
+      "en": "situation, circumstances",
+      "ex": "現在の状況",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "影響",
+      "read": "えいきょう",
+      "zh": "影響",
+      "en": "influence, effect",
+      "ex": "悪影響を与える",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "意図",
+      "read": "いと",
+      "zh": "意圖",
+      "en": "intention, purpose",
+      "ex": "明確な意図",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "課題",
+      "read": "かだい",
+      "zh": "課題",
+      "en": "task, issue",
+      "ex": "重要な課題",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "観点",
+      "read": "かんてん",
+      "zh": "觀點",
+      "en": "viewpoint, perspective",
+      "ex": "別の観点から",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "基盤",
+      "read": "きばん",
+      "zh": "基礎、基盤",
+      "en": "foundation, base",
+      "ex": "技術基盤",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "機能",
+      "read": "きのう",
+      "zh": "功能",
+      "en": "function, feature",
+      "ex": "新しい機能",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "効率",
+      "read": "こうりつ",
+      "zh": "效率",
+      "en": "efficiency",
+      "ex": "効率が上がる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "姿勢",
+      "read": "しせい",
+      "zh": "姿態、態度",
+      "en": "posture, attitude",
+      "ex": "前向きな姿勢",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "主張",
+      "read": "しゅちょう",
+      "zh": "主張",
+      "en": "claim, assertion",
+      "ex": "自分の主張",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "成果",
+      "read": "せいか",
+      "zh": "成果",
+      "en": "result, outcome",
+      "ex": "研究の成果",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "相違",
+      "read": "そうい",
+      "zh": "差異",
+      "en": "difference, discrepancy",
+      "ex": "意見の相違",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "側面",
+      "read": "そくめん",
+      "zh": "側面",
+      "en": "aspect, side",
+      "ex": "別の側面",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "代償",
+      "read": "だいしょう",
+      "zh": "代價",
+      "en": "price, compensation",
+      "ex": "代償を払う",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "妥協",
+      "read": "だきょう",
+      "zh": "妥協",
+      "en": "compromise",
+      "ex": "妥協点を見つける",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "知識",
+      "read": "ちしき",
+      "zh": "知識",
+      "en": "knowledge",
+      "ex": "専門知識",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "提唱",
+      "read": "ていしょう",
+      "zh": "提倡",
+      "en": "advocacy, proposal",
+      "ex": "新理論を提唱する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "展開",
+      "read": "てんかい",
+      "zh": "展開",
+      "en": "development, deployment",
+      "ex": "議論の展開",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "同様",
+      "read": "どうよう",
+      "zh": "同樣",
+      "en": "same, similar",
+      "ex": "同様の問題",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "把握",
+      "read": "はあく",
+      "zh": "掌握",
+      "en": "grasp, understanding",
+      "ex": "現状を把握する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "背景",
+      "read": "はいけい",
+      "zh": "背景",
+      "en": "background",
+      "ex": "歴史的背景",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "判断",
+      "read": "はんだん",
+      "zh": "判斷",
+      "en": "judgment, decision",
+      "ex": "適切な判断",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "批判",
+      "read": "ひはん",
+      "zh": "批判",
+      "en": "criticism",
+      "ex": "厳しい批判",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "普及",
+      "read": "ふきゅう",
+      "zh": "普及",
+      "en": "spread, popularization",
+      "ex": "技術の普及",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "変容",
+      "read": "へんよう",
+      "zh": "變容、變化",
+      "en": "transformation",
+      "ex": "社会の変容",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "本質",
+      "read": "ほんしつ",
+      "zh": "本質",
+      "en": "essence, nature",
+      "ex": "問題の本質",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "模索",
+      "read": "もさく",
+      "zh": "摸索",
+      "en": "groping, searching",
+      "ex": "解決策を模索する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "優位",
+      "read": "ゆうい",
+      "zh": "優勢",
+      "en": "superiority, advantage",
+      "ex": "競争で優位に立つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "余地",
+      "read": "よち",
+      "zh": "餘地",
+      "en": "room, margin",
+      "ex": "改善の余地がある",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "論争",
+      "read": "ろんそう",
+      "zh": "論爭",
+      "en": "controversy, debate",
+      "ex": "激しい論争",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "隔たり",
+      "read": "へだたり",
+      "zh": "差距、隔閡",
+      "en": "gap, distance",
+      "ex": "意見の隔たり",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "行方",
+      "read": "ゆくえ",
+      "zh": "去向、下落",
+      "en": "whereabouts",
+      "ex": "行方不明になる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "手掛かり",
+      "read": "てがかり",
+      "zh": "線索、頭緒",
+      "en": "clue, hint",
+      "ex": "解決の手掛かり",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "流れ",
+      "read": "ながれ",
+      "zh": "流程、趨勢",
+      "en": "flow, trend",
+      "ex": "時代の流れ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "節目",
+      "read": "ふしめ",
+      "zh": "節點、轉折點",
+      "en": "turning point, milestone",
+      "ex": "人生の節目",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "落とし穴",
+      "read": "おとしあな",
+      "zh": "陷阱",
+      "en": "pitfall, trap",
+      "ex": "落とし穴にはまる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "弊社",
+      "read": "へいしゃ",
+      "zh": "敝公司（謙稱）",
+      "en": "our company (humble)",
+      "ex": "弊社の製品",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "曖昧",
+      "read": "あいまい",
+      "zh": "模糊、曖昧",
+      "en": "vague, ambiguous",
+      "ex": "曖昧な返答",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "安易",
+      "read": "あんい",
+      "zh": "輕率、輕易",
+      "en": "easy-going, careless",
+      "ex": "安易な判断",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "穏やか",
+      "read": "おだやか",
+      "zh": "溫和、平靜",
+      "en": "gentle, calm",
+      "ex": "穏やかな人",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "果敢",
+      "read": "かかん",
+      "zh": "果敢",
+      "en": "bold, daring",
+      "ex": "果敢に挑む",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "格別",
+      "read": "かくべつ",
+      "zh": "格外、特別",
+      "en": "special, exceptional",
+      "ex": "格別の配慮",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "苛酷",
+      "read": "かこく",
+      "zh": "苛刻、嚴酷",
+      "en": "severe, harsh",
+      "ex": "苛酷な労働条件",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "寛大",
+      "read": "かんだい",
+      "zh": "寬大",
+      "en": "lenient, generous",
+      "ex": "寛大な処置",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "巧妙",
+      "read": "こうみょう",
+      "zh": "巧妙",
+      "en": "clever, ingenious",
+      "ex": "巧妙な手口",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "崇高",
+      "read": "すうこう",
+      "zh": "崇高",
+      "en": "lofty, sublime",
+      "ex": "崇高な理想",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "精巧",
+      "read": "せいこう",
+      "zh": "精巧、精緻",
+      "en": "elaborate, precise",
+      "ex": "精巧な機械",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "鮮明",
+      "read": "せんめい",
+      "zh": "鮮明",
+      "en": "vivid, clear",
+      "ex": "鮮明な記憶",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "多大",
+      "read": "ただい",
+      "zh": "很大、重大",
+      "en": "great, extensive",
+      "ex": "多大な努力",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "大胆",
+      "read": "だいたん",
+      "zh": "大膽",
+      "en": "bold, daring",
+      "ex": "大胆な行動",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "緻密",
+      "read": "ちみつ",
+      "zh": "縝密、精細",
+      "en": "minute, precise",
+      "ex": "緻密な分析",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "適切",
+      "read": "てきせつ",
+      "zh": "適切",
+      "en": "appropriate, suitable",
+      "ex": "適切な判断",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "徹底",
+      "read": "てってい",
+      "zh": "徹底",
+      "en": "thorough",
+      "ex": "徹底的な調査",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "漠然",
+      "read": "ばくぜん",
+      "zh": "模糊、朦朧",
+      "en": "vague, dim",
+      "ex": "漠然とした不安",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "複雑",
+      "read": "ふくざつ",
+      "zh": "複雜",
+      "en": "complex, complicated",
+      "ex": "複雑な問題",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "不屈",
+      "read": "ふくつ",
+      "zh": "不屈",
+      "en": "indomitable",
+      "ex": "不屈の精神",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "膨大",
+      "read": "ぼうだい",
+      "zh": "龐大",
+      "en": "enormous, vast",
+      "ex": "膨大なデータ",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "無謀",
+      "read": "むぼう",
+      "zh": "無謀、魯莽",
+      "en": "reckless",
+      "ex": "無謀な計画",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "明瞭",
+      "read": "めいりょう",
+      "zh": "明瞭",
+      "en": "clear, distinct",
+      "ex": "明瞭な説明",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "優雅",
+      "read": "ゆうが",
+      "zh": "優雅",
+      "en": "elegant, graceful",
+      "ex": "優雅な動き",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "良識",
+      "read": "りょうしき",
+      "zh": "良識、常識",
+      "en": "good sense",
+      "ex": "良識ある判断",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "あたかも",
+      "read": "あたかも",
+      "zh": "宛如、好像",
+      "en": "as if, just like",
+      "ex": "あたかも本物のようだ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "いかに",
+      "read": "いかに",
+      "zh": "如何、多麼",
+      "en": "how, in what way",
+      "ex": "いかに困難でも",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "いよいよ",
+      "read": "いよいよ",
+      "zh": "終於、愈加",
+      "en": "at last, increasingly",
+      "ex": "いよいよ始まる",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "かえって",
+      "read": "かえって",
+      "zh": "反而",
+      "en": "on the contrary",
+      "ex": "かえって悪化した",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "かつて",
+      "read": "かつて",
+      "zh": "曾經",
+      "en": "once, formerly",
+      "ex": "かつて栄えた町",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "概して",
+      "read": "がいして",
+      "zh": "大體上",
+      "en": "generally, on the whole",
+      "ex": "概して良好だ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "切に",
+      "read": "せつに",
+      "zh": "切切地、懇切地",
+      "en": "earnestly, sincerely",
+      "ex": "切に望む",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "専ら",
+      "read": "もっぱら",
+      "zh": "專門地、一心一意",
+      "en": "exclusively, solely",
+      "ex": "専ら研究に取り組む",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "総じて",
+      "read": "そうじて",
+      "zh": "總體上",
+      "en": "generally, all in all",
+      "ex": "総じて良い結果",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "たちまち",
+      "read": "たちまち",
+      "zh": "立刻、馬上",
+      "en": "immediately, at once",
+      "ex": "たちまち広がった",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "ひときわ",
+      "read": "ひときわ",
+      "zh": "格外、特別",
+      "en": "especially, remarkably",
+      "ex": "ひときわ目立つ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "まして",
+      "read": "まして",
+      "zh": "何況、更加",
+      "en": "all the more, much less",
+      "ex": "まして子供には無理だ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "むしろ",
+      "read": "むしろ",
+      "zh": "倒不如、更恰當",
+      "en": "rather, if anything",
+      "ex": "むしろ賛成だ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "むやみに",
+      "read": "むやみに",
+      "zh": "胡亂地、無謂地",
+      "en": "recklessly, blindly",
+      "ex": "むやみに信じない",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "もはや",
+      "read": "もはや",
+      "zh": "已經（不）、再也",
+      "en": "no longer, already",
+      "ex": "もはや取り返せない",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "やがて",
+      "read": "やがて",
+      "zh": "不久、最終",
+      "en": "before long, eventually",
+      "ex": "やがて解決するだろう",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "わずかに",
+      "read": "わずかに",
+      "zh": "僅僅、稍微",
+      "en": "just, slightly",
+      "ex": "わずかに差がある",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "かねない",
+      "read": "かねない",
+      "zh": "可能會（負面）",
+      "en": "might do (negative possibility)",
+      "ex": "失敗しかねない",
+      "cat": "gram",
+      "level": "n1"
+    },
+    {
+      "jp": "を余儀なくされる",
+      "read": "をよぎなくされる",
+      "zh": "被迫",
+      "en": "to be forced to",
+      "ex": "中止を余儀なくされる",
+      "cat": "gram",
+      "level": "n1"
+    },
+    {
+      "jp": "に至って",
+      "read": "にいたって",
+      "zh": "到了…程度",
+      "en": "having reached the point of",
+      "ex": "危機に至っては",
+      "cat": "gram",
+      "level": "n1"
+    },
+    {
+      "jp": "にもかかわらず",
+      "read": "にもかかわらず",
+      "zh": "儘管、雖然",
+      "en": "despite, in spite of",
+      "ex": "失敗にもかかわらず",
+      "cat": "gram",
+      "level": "n1"
+    },
+    {
+      "jp": "をはじめとして",
+      "read": "をはじめとして",
+      "zh": "以…為首",
+      "en": "starting with, including",
+      "ex": "東京をはじめとして",
+      "cat": "gram",
+      "level": "n1"
+    },
+    {
+      "jp": "いかんによっては",
+      "read": "いかんによっては",
+      "zh": "根據情況",
+      "en": "depending on",
+      "ex": "結果いかんによっては",
+      "cat": "gram",
+      "level": "n1"
+    },
+    {
+      "jp": "ともなると",
+      "read": "ともなると",
+      "zh": "一旦到了…",
+      "en": "when it comes to",
+      "ex": "大人ともなると",
+      "cat": "gram",
+      "level": "n1"
+    },
+    {
+      "jp": "とあれば",
+      "read": "とあれば",
+      "zh": "若是…的話",
+      "en": "if it is (for)",
+      "ex": "必要とあれば",
+      "cat": "gram",
+      "level": "n1"
+    },
+    {
+      "jp": "はおろか",
+      "read": "はおろか",
+      "zh": "別說…就連",
+      "en": "let alone, not to mention",
+      "ex": "食事はおろか水も",
+      "cat": "gram",
+      "level": "n1"
+    },
+    {
+      "jp": "ならではの",
+      "read": "ならではの",
+      "zh": "獨有的",
+      "en": "unique to, only possible with",
+      "ex": "プロならではの技",
+      "cat": "gram",
+      "level": "n1"
+    },
+    {
+      "jp": "一環",
+      "read": "いっかん",
+      "zh": "一環",
+      "en": "part of, link in",
+      "ex": "計画の一環として",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "一括",
+      "read": "いっかつ",
+      "zh": "一括、統一",
+      "en": "lump sum, package",
+      "ex": "一括して処理する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "因果",
+      "read": "いんが",
+      "zh": "因果",
+      "en": "cause and effect",
+      "ex": "因果関係",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "運営",
+      "read": "うんえい",
+      "zh": "運營",
+      "en": "management, operation",
+      "ex": "組織の運営",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "円滑",
+      "read": "えんかつ",
+      "zh": "圓滑、順暢",
+      "en": "smooth, harmonious",
+      "ex": "円滑に進む",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "応用",
+      "read": "おうよう",
+      "zh": "應用",
+      "en": "application, applied",
+      "ex": "知識を応用する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "温存",
+      "read": "おんぞん",
+      "zh": "保留、保存",
+      "en": "preservation, saving",
+      "ex": "戦力を温存する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "解明",
+      "read": "かいめい",
+      "zh": "解明、闡明",
+      "en": "clarification, elucidation",
+      "ex": "原因を解明する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "過渡期",
+      "read": "かとき",
+      "zh": "過渡期",
+      "en": "transitional period",
+      "ex": "変革の過渡期",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "勘案",
+      "read": "かんあん",
+      "zh": "斟酌、考慮",
+      "en": "consideration, taking into account",
+      "ex": "諸事情を勘案する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "看板",
+      "read": "かんばん",
+      "zh": "招牌、旗號",
+      "en": "signboard, flagship",
+      "ex": "看板商品",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "規律",
+      "read": "きりつ",
+      "zh": "紀律",
+      "en": "discipline, order",
+      "ex": "規律を守る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "軌跡",
+      "read": "きせき",
+      "zh": "軌跡",
+      "en": "locus, trail",
+      "ex": "研究者の軌跡",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "救済",
+      "read": "きゅうさい",
+      "zh": "救濟",
+      "en": "relief, salvation",
+      "ex": "被災者を救済する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "共存",
+      "read": "きょうぞん",
+      "zh": "共存",
+      "en": "coexistence",
+      "ex": "平和的に共存する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "協調",
+      "read": "きょうちょう",
+      "zh": "協調",
+      "en": "cooperation, coordination",
+      "ex": "協調して取り組む",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "均衡",
+      "read": "きんこう",
+      "zh": "均衡",
+      "en": "balance, equilibrium",
+      "ex": "均衡を保つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "具体化",
+      "read": "ぐたいか",
+      "zh": "具體化",
+      "en": "materialization",
+      "ex": "計画を具体化する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "軽視",
+      "read": "けいし",
+      "zh": "輕視",
+      "en": "underestimation",
+      "ex": "安全を軽視する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "現実",
+      "read": "げんじつ",
+      "zh": "現實",
+      "en": "reality",
+      "ex": "厳しい現実",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "公益",
+      "read": "こうえき",
+      "zh": "公益",
+      "en": "public good",
+      "ex": "公益に反する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "考慮",
+      "read": "こうりょ",
+      "zh": "考慮",
+      "en": "consideration",
+      "ex": "考慮に入れる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "互恵",
+      "read": "ごけい",
+      "zh": "互惠",
+      "en": "mutual benefit",
+      "ex": "互恵関係",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "克服",
+      "read": "こくふく",
+      "zh": "克服",
+      "en": "overcoming",
+      "ex": "困難を克服する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "指摘",
+      "read": "してき",
+      "zh": "指出",
+      "en": "pointing out",
+      "ex": "問題点を指摘する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "実態",
+      "read": "じったい",
+      "zh": "實態、實況",
+      "en": "actual state",
+      "ex": "実態を把握する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "主導",
+      "read": "しゅどう",
+      "zh": "主導",
+      "en": "leadership, initiative",
+      "ex": "主導権を握る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "充実",
+      "read": "じゅうじつ",
+      "zh": "充實",
+      "en": "fulfillment, enrichment",
+      "ex": "内容の充実",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "承認",
+      "read": "しょうにん",
+      "zh": "承認",
+      "en": "approval, recognition",
+      "ex": "申請が承認された",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "深刻",
+      "read": "しんこく",
+      "zh": "嚴重",
+      "en": "serious, grave",
+      "ex": "深刻な問題",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "信頼",
+      "read": "しんらい",
+      "zh": "信賴",
+      "en": "trust, confidence",
+      "ex": "信頼を築く",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "成立",
+      "read": "せいりつ",
+      "zh": "成立",
+      "en": "establishment, formation",
+      "ex": "契約が成立する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "相互",
+      "read": "そうご",
+      "zh": "相互",
+      "en": "mutual, reciprocal",
+      "ex": "相互理解",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "増大",
+      "read": "ぞうだい",
+      "zh": "增大",
+      "en": "increase, growth",
+      "ex": "リスクが増大する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "相談",
+      "read": "そうだん",
+      "zh": "商量",
+      "en": "consultation",
+      "ex": "専門家に相談する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "存続",
+      "read": "そんぞく",
+      "zh": "存續",
+      "en": "continuation, survival",
+      "ex": "組織の存続",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "体制",
+      "read": "たいせい",
+      "zh": "體制",
+      "en": "system, regime",
+      "ex": "新しい体制",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "対立",
+      "read": "たいりつ",
+      "zh": "對立",
+      "en": "confrontation, opposition",
+      "ex": "意見が対立する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "妥当性",
+      "read": "だとうせい",
+      "zh": "妥當性",
+      "en": "validity, appropriateness",
+      "ex": "妥当性を検証する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "段階",
+      "read": "だんかい",
+      "zh": "階段、階段",
+      "en": "stage, step",
+      "ex": "次の段階へ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "徴収",
+      "read": "ちょうしゅう",
+      "zh": "徵收",
+      "en": "collection, levying",
+      "ex": "税金を徴収する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "調整",
+      "read": "ちょうせい",
+      "zh": "調整",
+      "en": "adjustment, coordination",
+      "ex": "スケジュールを調整する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "低迷",
+      "read": "ていめい",
+      "zh": "低迷",
+      "en": "slump, stagnation",
+      "ex": "業績が低迷する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "統合",
+      "read": "とうごう",
+      "zh": "統合",
+      "en": "integration, unification",
+      "ex": "システムを統合する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "導入",
+      "read": "どうにゅう",
+      "zh": "導入",
+      "en": "introduction, adoption",
+      "ex": "新技術の導入",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "特性",
+      "read": "とくせい",
+      "zh": "特性",
+      "en": "characteristic, property",
+      "ex": "素材の特性",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "名目",
+      "read": "めいもく",
+      "zh": "名義、名目",
+      "en": "nominal, pretext",
+      "ex": "名目だけの役職",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "問題提起",
+      "read": "もんだいていき",
+      "zh": "提出問題",
+      "en": "raising an issue",
+      "ex": "問題提起をする",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "予測",
+      "read": "よそく",
+      "zh": "預測",
+      "en": "prediction, forecast",
+      "ex": "将来を予測する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "連携",
+      "read": "れんけい",
+      "zh": "聯合、協作",
+      "en": "cooperation, collaboration",
+      "ex": "部門間の連携",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "論拠",
+      "read": "ろんきょ",
+      "zh": "論據",
+      "en": "argument, basis",
+      "ex": "論拠を示す",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "改善",
+      "read": "かいぜん",
+      "zh": "改善",
+      "en": "improvement",
+      "ex": "品質の改善",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "仮定",
+      "read": "かてい",
+      "zh": "假定、假設",
+      "en": "assumption, hypothesis",
+      "ex": "仮定の話",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "関与",
+      "read": "かんよ",
+      "zh": "關與",
+      "en": "involvement, participation",
+      "ex": "事件に関与する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "基準",
+      "read": "きじゅん",
+      "zh": "基準",
+      "en": "standard, criterion",
+      "ex": "評価基準",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "境界",
+      "read": "きょうかい",
+      "zh": "邊界",
+      "en": "boundary, border",
+      "ex": "境界を越える",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "競争",
+      "read": "きょうそう",
+      "zh": "競爭",
+      "en": "competition",
+      "ex": "市場競争",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "協力",
+      "read": "きょうりょく",
+      "zh": "合作",
+      "en": "cooperation",
+      "ex": "協力を求める",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "共有",
+      "read": "きょうゆう",
+      "zh": "共享",
+      "en": "sharing",
+      "ex": "情報を共有する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "拒否",
+      "read": "きょひ",
+      "zh": "拒絕",
+      "en": "refusal, rejection",
+      "ex": "申請を拒否する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "限界",
+      "read": "げんかい",
+      "zh": "極限",
+      "en": "limit, boundary",
+      "ex": "限界に達する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "合理化",
+      "read": "ごうりか",
+      "zh": "合理化",
+      "en": "rationalization",
+      "ex": "業務の合理化",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "獲得",
+      "read": "かくとく",
+      "zh": "獲得",
+      "en": "acquisition, gaining",
+      "ex": "スキルを獲得する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "確保",
+      "read": "かくほ",
+      "zh": "確保",
+      "en": "securing, ensuring",
+      "ex": "資金を確保する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "配慮",
+      "read": "はいりょ",
+      "zh": "考量、體貼",
+      "en": "consideration, care",
+      "ex": "十分な配慮",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "排除",
+      "read": "はいじょ",
+      "zh": "排除",
+      "en": "exclusion, elimination",
+      "ex": "障害を排除する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "発揮",
+      "read": "はっき",
+      "zh": "發揮",
+      "en": "display, demonstration",
+      "ex": "能力を発揮する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "発展",
+      "read": "はってん",
+      "zh": "發展",
+      "en": "development, growth",
+      "ex": "経済の発展",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "反映",
+      "read": "はんえい",
+      "zh": "反映",
+      "en": "reflection, representing",
+      "ex": "意見を反映する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "評価",
+      "read": "ひょうか",
+      "zh": "評價",
+      "en": "evaluation, appreciation",
+      "ex": "高く評価される",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "分析",
+      "read": "ぶんせき",
+      "zh": "分析",
+      "en": "analysis",
+      "ex": "データを分析する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "変革",
+      "read": "へんかく",
+      "zh": "變革",
+      "en": "reform, revolution",
+      "ex": "社会変革",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "補完",
+      "read": "ほかん",
+      "zh": "補全",
+      "en": "complementing",
+      "ex": "互いを補完する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "保持",
+      "read": "ほじ",
+      "zh": "保持",
+      "en": "maintenance, retention",
+      "ex": "現状を保持する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "目安",
+      "read": "めやす",
+      "zh": "大概標準",
+      "en": "guide, rough estimate",
+      "ex": "時間の目安",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "問い合わせ",
+      "read": "といあわせ",
+      "zh": "詢問",
+      "en": "inquiry",
+      "ex": "問い合わせに答える",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "役割",
+      "read": "やくわり",
+      "zh": "角色、職責",
+      "en": "role",
+      "ex": "重要な役割を担う",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "要素",
+      "read": "ようそ",
+      "zh": "要素",
+      "en": "element, factor",
+      "ex": "重要な要素",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "理解",
+      "read": "りかい",
+      "zh": "理解",
+      "en": "understanding",
+      "ex": "深く理解する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "利点",
+      "read": "りてん",
+      "zh": "優點",
+      "en": "advantage, merit",
+      "ex": "この方法の利点",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "論点",
+      "read": "ろんてん",
+      "zh": "論點",
+      "en": "point of argument",
+      "ex": "論点を整理する",
+      "cat": "noun",
+      "level": "n2"
+    },
+    {
+      "jp": "甘んじる",
+      "read": "あまんじる",
+      "zh": "甘願、忍受",
+      "en": "to resign oneself to",
+      "ex": "現状に甘んじる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "暴く",
+      "read": "あばく",
+      "zh": "揭露、揭發",
+      "en": "to expose, reveal",
+      "ex": "不正を暴く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "彩る",
+      "read": "いろどる",
+      "zh": "點綴、增色",
+      "en": "to color, adorn",
+      "ex": "秋の山を彩る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "率いる",
+      "read": "ひきいる",
+      "zh": "率領",
+      "en": "to lead, command",
+      "ex": "軍を率いる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "承る",
+      "read": "うけたまわる",
+      "zh": "恭聽、接受（謙）",
+      "en": "to humbly receive",
+      "ex": "ご注文を承る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "奪う",
+      "read": "うばう",
+      "zh": "奪取",
+      "en": "to snatch, deprive",
+      "ex": "命を奪う",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "及ぼす",
+      "read": "およぼす",
+      "zh": "施加、帶來",
+      "en": "to exert, affect",
+      "ex": "影響を及ぼす",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "懐く",
+      "read": "なつく",
+      "zh": "親近、依戀",
+      "en": "to become attached to",
+      "ex": "子供が懐く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "滅ぼす",
+      "read": "ほろぼす",
+      "zh": "消滅、滅亡",
+      "en": "to destroy, ruin",
+      "ex": "国を滅ぼす",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "嘆願する",
+      "read": "たんがんする",
+      "zh": "懇求、請願",
+      "en": "to petition, implore",
+      "ex": "釈放を嘆願する",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "掌る",
+      "read": "つかさどる",
+      "zh": "掌管、主管",
+      "en": "to administer, be in charge",
+      "ex": "行政を掌る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "賄う",
+      "read": "まかなう",
+      "zh": "供應、籌措",
+      "en": "to supply, finance",
+      "ex": "費用を賄う",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "乗じる",
+      "read": "じょうじる",
+      "zh": "乘機、利用",
+      "en": "to take advantage of",
+      "ex": "混乱に乗じる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "潜む",
+      "read": "ひそむ",
+      "zh": "潛藏、潛伏",
+      "en": "to lurk, hide",
+      "ex": "危険が潜む",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "彷徨う",
+      "read": "さまよう",
+      "zh": "徘徊、漫步",
+      "en": "to wander",
+      "ex": "街を彷徨う",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "掻き立てる",
+      "read": "かきたてる",
+      "zh": "激起、煽起",
+      "en": "to stir up, arouse",
+      "ex": "好奇心を掻き立てる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "組み込む",
+      "read": "くみこむ",
+      "zh": "納入、組合",
+      "en": "to incorporate, embed",
+      "ex": "機能を組み込む",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "見据える",
+      "read": "みすえる",
+      "zh": "凝視、著眼",
+      "en": "to fix one's gaze on",
+      "ex": "将来を見据える",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "絞り込む",
+      "read": "しぼりこむ",
+      "zh": "縮小、篩選",
+      "en": "to narrow down",
+      "ex": "候補を絞り込む",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "積み重ねる",
+      "read": "つみかさねる",
+      "zh": "積累",
+      "en": "to pile up, accumulate",
+      "ex": "経験を積み重ねる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "踏み出す",
+      "read": "ふみだす",
+      "zh": "邁出、踏出",
+      "en": "to step out, embark",
+      "ex": "新たな一歩を踏み出す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "思い知る",
+      "read": "おもいしる",
+      "zh": "深切體會",
+      "en": "to realize keenly",
+      "ex": "困難を思い知る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "組み立てる",
+      "read": "くみたてる",
+      "zh": "組裝、構建",
+      "en": "to assemble, construct",
+      "ex": "論理を組み立てる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "打ち立てる",
+      "read": "うちたてる",
+      "zh": "建立、樹立",
+      "en": "to establish, set up",
+      "ex": "記録を打ち立てる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "切り開く",
+      "read": "きりひらく",
+      "zh": "開拓",
+      "en": "to open up, pioneer",
+      "ex": "道を切り開く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "向き合う",
+      "read": "むきあう",
+      "zh": "面對、正視",
+      "en": "to face, confront",
+      "ex": "問題に向き合う",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "言い渡す",
+      "read": "いいわたす",
+      "zh": "宣告、命令",
+      "en": "to pronounce, order",
+      "ex": "判決を言い渡す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "取り組む",
+      "read": "とりくむ",
+      "zh": "努力應對",
+      "en": "to tackle, work on",
+      "ex": "課題に取り組む",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "割り込む",
+      "read": "わりこむ",
+      "zh": "插入、插隊",
+      "en": "to cut in, interrupt",
+      "ex": "列に割り込む",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "成し遂げる",
+      "read": "なしとげる",
+      "zh": "完成、實現",
+      "en": "to accomplish",
+      "ex": "偉業を成し遂げる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "アイデンティティ",
+      "read": "あいでんてぃてぃ",
+      "zh": "認同感、身份",
+      "en": "identity",
+      "ex": "アイデンティティの確立",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "イノベーション",
+      "read": "いのべーしょん",
+      "zh": "創新",
+      "en": "innovation",
+      "ex": "技術イノベーション",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "インフラ",
+      "read": "いんふら",
+      "zh": "基礎設施",
+      "en": "infrastructure",
+      "ex": "インフラを整備する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "グローバル化",
+      "read": "ぐろーばるか",
+      "zh": "全球化",
+      "en": "globalization",
+      "ex": "グローバル化が進む",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "コンセンサス",
+      "read": "こんせんさす",
+      "zh": "共識",
+      "en": "consensus",
+      "ex": "コンセンサスを得る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "ダイバーシティ",
+      "read": "だいばーしてぃ",
+      "zh": "多元化",
+      "en": "diversity",
+      "ex": "ダイバーシティを推進する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "パラダイム",
+      "read": "ぱらだいむ",
+      "zh": "典範",
+      "en": "paradigm",
+      "ex": "パラダイムシフト",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "プロセス",
+      "read": "ぷろせす",
+      "zh": "過程",
+      "en": "process",
+      "ex": "製造プロセス",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "メカニズム",
+      "read": "めかにずむ",
+      "zh": "機制",
+      "en": "mechanism",
+      "ex": "社会的メカニズム",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "リスク管理",
+      "read": "りすくかんり",
+      "zh": "風險管理",
+      "en": "risk management",
+      "ex": "リスク管理を徹底する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "遺産",
+      "read": "いさん",
+      "zh": "遺產",
+      "en": "heritage, legacy",
+      "ex": "文化遺産",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "一致",
+      "read": "いっち",
+      "zh": "一致",
+      "en": "agreement, accord",
+      "ex": "意見が一致する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "陰謀",
+      "read": "いんぼう",
+      "zh": "陰謀",
+      "en": "conspiracy, plot",
+      "ex": "陰謀を企てる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "確信",
+      "read": "かくしん",
+      "zh": "確信",
+      "en": "conviction, certainty",
+      "ex": "成功を確信する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "核心",
+      "read": "かくしん",
+      "zh": "核心",
+      "en": "core, crux",
+      "ex": "問題の核心",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "慣例",
+      "read": "かんれい",
+      "zh": "慣例",
+      "en": "custom, convention",
+      "ex": "慣例に従う",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "感慨",
+      "read": "かんがい",
+      "zh": "感慨",
+      "en": "deep emotion",
+      "ex": "感慨深い",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "関連",
+      "read": "かんれん",
+      "zh": "關聯",
+      "en": "connection, relation",
+      "ex": "直接の関連はない",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "危機感",
+      "read": "ききかん",
+      "zh": "危機意識",
+      "en": "sense of crisis",
+      "ex": "危機感を持つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "機転",
+      "read": "きてん",
+      "zh": "機智",
+      "en": "quick wit",
+      "ex": "機転を利かせる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "共鳴",
+      "read": "きょうめい",
+      "zh": "共鳴",
+      "en": "resonance, sympathy",
+      "ex": "主張に共鳴する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "緊迫",
+      "read": "きんぱく",
+      "zh": "緊迫",
+      "en": "tension, urgency",
+      "ex": "事態が緊迫する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "原則",
+      "read": "げんそく",
+      "zh": "原則",
+      "en": "principle, rule",
+      "ex": "基本原則",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "現象",
+      "read": "げんしょう",
+      "zh": "現象",
+      "en": "phenomenon",
+      "ex": "社会現象",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "後退",
+      "read": "こうたい",
+      "zh": "後退",
+      "en": "retreat, regression",
+      "ex": "交渉が後退する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "根本",
+      "read": "こんぽん",
+      "zh": "根本",
+      "en": "root, fundamental",
+      "ex": "根本的な解決",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "混迷",
+      "read": "こんめい",
+      "zh": "混迷",
+      "en": "confusion, chaos",
+      "ex": "政治が混迷する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "在り方",
+      "read": "ありかた",
+      "zh": "應有的狀態",
+      "en": "proper state, ideal form",
+      "ex": "組織の在り方",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "試行錯誤",
+      "read": "しこうさくご",
+      "zh": "試錯",
+      "en": "trial and error",
+      "ex": "試行錯誤を繰り返す",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "持続可能性",
+      "read": "じぞくかのうせい",
+      "zh": "可持續性",
+      "en": "sustainability",
+      "ex": "持続可能性を追求する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "事例",
+      "read": "じれい",
+      "zh": "事例",
+      "en": "case, example",
+      "ex": "具体的な事例",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "収束",
+      "read": "しゅうそく",
+      "zh": "收斂",
+      "en": "convergence",
+      "ex": "問題が収束する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "自律",
+      "read": "じりつ",
+      "zh": "自律",
+      "en": "autonomy, self-regulation",
+      "ex": "自律的に動く",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "深化",
+      "read": "しんか",
+      "zh": "深化",
+      "en": "deepening",
+      "ex": "関係が深化する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "信憑性",
+      "read": "しんぴょうせい",
+      "zh": "可信度",
+      "en": "credibility",
+      "ex": "信憑性が高い",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "新陳代謝",
+      "read": "しんちんたいしゃ",
+      "zh": "新陳代謝",
+      "en": "metabolism, renewal",
+      "ex": "組織の新陳代謝",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "推進",
+      "read": "すいしん",
+      "zh": "推進",
+      "en": "promotion, drive",
+      "ex": "計画を推進する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "成熟",
+      "read": "せいじゅく",
+      "zh": "成熟",
+      "en": "maturity, ripeness",
+      "ex": "社会が成熟する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "整合性",
+      "read": "せいごうせい",
+      "zh": "一致性",
+      "en": "consistency",
+      "ex": "整合性を保つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "争点",
+      "read": "そうてん",
+      "zh": "爭點",
+      "en": "point of contention",
+      "ex": "論争の争点",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "相関",
+      "read": "そうかん",
+      "zh": "相關",
+      "en": "correlation",
+      "ex": "強い相関がある",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "多面的",
+      "read": "ためんてき",
+      "zh": "多面性的",
+      "en": "multifaceted",
+      "ex": "多面的なアプローチ",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "単純化",
+      "read": "たんじゅんか",
+      "zh": "簡單化",
+      "en": "simplification",
+      "ex": "問題を単純化する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "的確",
+      "read": "てきかく",
+      "zh": "確切、準確",
+      "en": "accurate, precise",
+      "ex": "的確な判断",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "転換",
+      "read": "てんかん",
+      "zh": "轉換",
+      "en": "conversion, change",
+      "ex": "方針の転換",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "統制",
+      "read": "とうせい",
+      "zh": "統制",
+      "en": "control, regulation",
+      "ex": "厳しい統制",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "突破口",
+      "read": "とっぱこう",
+      "zh": "突破口",
+      "en": "breakthrough",
+      "ex": "突破口を見つける",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "内包",
+      "read": "ないほう",
+      "zh": "內含",
+      "en": "inclusion, implication",
+      "ex": "問題を内包する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "二極化",
+      "read": "にきょくか",
+      "zh": "兩極化",
+      "en": "polarization",
+      "ex": "社会の二極化",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "認識",
+      "read": "にんしき",
+      "zh": "認識",
+      "en": "recognition, awareness",
+      "ex": "問題を認識する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "排斥",
+      "read": "はいせき",
+      "zh": "排斥",
+      "en": "exclusion, rejection",
+      "ex": "異端者を排斥する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "波紋",
+      "read": "はもん",
+      "zh": "波紋、影響",
+      "en": "ripple, controversy",
+      "ex": "波紋を広げる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "反論",
+      "read": "はんろん",
+      "zh": "反論",
+      "en": "counterargument",
+      "ex": "反論を述べる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "比較",
+      "read": "ひかく",
+      "zh": "比較",
+      "en": "comparison",
+      "ex": "他社との比較",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "比率",
+      "read": "ひりつ",
+      "zh": "比率",
+      "en": "ratio, proportion",
+      "ex": "成功の比率",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "復興",
+      "read": "ふっこう",
+      "zh": "復興",
+      "en": "revival, reconstruction",
+      "ex": "地域の復興",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "不均衡",
+      "read": "ふきんこう",
+      "zh": "不均衡",
+      "en": "imbalance",
+      "ex": "経済の不均衡",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "分岐",
+      "read": "ぶんき",
+      "zh": "分歧",
+      "en": "branch, divergence",
+      "ex": "意見が分岐する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "閉塞感",
+      "read": "へいそくかん",
+      "zh": "閉塞感",
+      "en": "sense of stagnation",
+      "ex": "社会の閉塞感",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "方向性",
+      "read": "ほうこうせい",
+      "zh": "方向性",
+      "en": "direction, orientation",
+      "ex": "方向性を定める",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "補助",
+      "read": "ほじょ",
+      "zh": "補助",
+      "en": "assistance, subsidy",
+      "ex": "補助金を受ける",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "未来像",
+      "read": "みらいぞう",
+      "zh": "未來願景",
+      "en": "vision of the future",
+      "ex": "社会の未来像",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "矛盾点",
+      "read": "むじゅんてん",
+      "zh": "矛盾點",
+      "en": "point of contradiction",
+      "ex": "矛盾点を指摘する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "明確化",
+      "read": "めいかくか",
+      "zh": "明確化",
+      "en": "clarification",
+      "ex": "目標を明確化する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "目標",
+      "read": "もくひょう",
+      "zh": "目標",
+      "en": "goal, target",
+      "ex": "目標を達成する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "優先度",
+      "read": "ゆうせんど",
+      "zh": "優先度",
+      "en": "priority",
+      "ex": "優先度が高い",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "要望",
+      "read": "ようぼう",
+      "zh": "要求",
+      "en": "request, demand",
+      "ex": "要望に応える",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "力量",
+      "read": "りきりょう",
+      "zh": "能力、實力",
+      "en": "ability, competence",
+      "ex": "指導者の力量",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "枠組み",
+      "read": "わくぐみ",
+      "zh": "框架",
+      "en": "framework",
+      "ex": "法律の枠組み",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "鋭敏",
+      "read": "えいびん",
+      "zh": "敏銳",
+      "en": "sharp, sensitive",
+      "ex": "鋭敏な感覚",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "過酷",
+      "read": "かこく",
+      "zh": "苛酷",
+      "en": "harsh, severe",
+      "ex": "過酷な環境",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "寡黙",
+      "read": "かもく",
+      "zh": "寡言",
+      "en": "taciturn, reticent",
+      "ex": "寡黙な人",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "冷静",
+      "read": "れいせい",
+      "zh": "冷靜",
+      "en": "calm, composed",
+      "ex": "冷静に判断する",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "綿密",
+      "read": "めんみつ",
+      "zh": "縝密",
+      "en": "careful, thorough",
+      "ex": "綿密な計画",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "繊細",
+      "read": "せんさい",
+      "zh": "纖細、敏感",
+      "en": "delicate, sensitive",
+      "ex": "繊細な感情",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "率先",
+      "read": "そっせん",
+      "zh": "率先",
+      "en": "taking the lead",
+      "ex": "率先して動く",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "精力的",
+      "read": "せいりょくてき",
+      "zh": "精力充沛的",
+      "en": "energetic, vigorous",
+      "ex": "精力的に活動する",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "壮絶",
+      "read": "そうぜつ",
+      "zh": "壯烈",
+      "en": "heroic, fierce",
+      "ex": "壮絶な闘い",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "不可欠",
+      "read": "ふかけつ",
+      "zh": "不可或缺",
+      "en": "indispensable",
+      "ex": "不可欠な要素",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "厳格",
+      "read": "げんかく",
+      "zh": "嚴格",
+      "en": "strict, rigid",
+      "ex": "厳格な規律",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "緩慢",
+      "read": "かんまん",
+      "zh": "緩慢",
+      "en": "slow, sluggish",
+      "ex": "緩慢な進行",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "高尚",
+      "read": "こうしょう",
+      "zh": "高尚",
+      "en": "noble, elevated",
+      "ex": "高尚な趣味",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "微妙",
+      "read": "びみょう",
+      "zh": "微妙",
+      "en": "subtle, delicate",
+      "ex": "微妙な違い",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "明白",
+      "read": "めいはく",
+      "zh": "明白",
+      "en": "clear, obvious",
+      "ex": "明白な事実",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "無難",
+      "read": "ぶなん",
+      "zh": "無難、穩妥",
+      "en": "safe, inoffensive",
+      "ex": "無難な選択",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "簡潔",
+      "read": "かんけつ",
+      "zh": "簡潔",
+      "en": "concise, brief",
+      "ex": "簡潔な説明",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "過剰",
+      "read": "かじょう",
+      "zh": "過剩",
+      "en": "excessive",
+      "ex": "過剰な反応",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "画期的",
+      "read": "かっきてき",
+      "zh": "劃時代的",
+      "en": "epoch-making, innovative",
+      "ex": "画期的な発明",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "偏狭",
+      "read": "へんきょう",
+      "zh": "偏狹",
+      "en": "narrow-minded",
+      "ex": "偏狭な考え方",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "一概に",
+      "read": "いちがいに",
+      "zh": "一概",
+      "en": "unconditionally, categorically",
+      "ex": "一概には言えない",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "言わずもがな",
+      "read": "いわずもがな",
+      "zh": "不用說",
+      "en": "needless to say",
+      "ex": "言わずもがなのことだ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "おのれ",
+      "read": "おのれ",
+      "zh": "自己（古語）",
+      "en": "oneself (archaic)",
+      "ex": "おのれを知る",
+      "cat": "pron",
+      "level": "n1"
+    },
+    {
+      "jp": "かくも",
+      "read": "かくも",
+      "zh": "如此",
+      "en": "so, this much",
+      "ex": "かくも美しい",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "ことごとく",
+      "read": "ことごとく",
+      "zh": "全部、悉數",
+      "en": "entirely, completely",
+      "ex": "ことごとく失敗する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "しかるべき",
+      "read": "しかるべき",
+      "zh": "相應的、適當的",
+      "en": "appropriate, relevant",
+      "ex": "しかるべき処置",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "せいぜい",
+      "read": "せいぜい",
+      "zh": "至多、充其量",
+      "en": "at most, at best",
+      "ex": "せいぜい三日かかる",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "ともすれば",
+      "read": "ともすれば",
+      "zh": "動不動就、往往",
+      "en": "apt to, prone to",
+      "ex": "ともすれば忘れがち",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "なおさら",
+      "read": "なおさら",
+      "zh": "更加、越發",
+      "en": "all the more",
+      "ex": "なおさら困難だ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "はなはだ",
+      "read": "はなはだ",
+      "zh": "甚、非常",
+      "en": "very, extremely",
+      "ex": "はなはだ遺憾だ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "ひいき",
+      "read": "ひいき",
+      "zh": "偏愛、袒護",
+      "en": "favoritism, patronage",
+      "ex": "ひいきにする",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "ほかならない",
+      "read": "ほかならない",
+      "zh": "正是、無非是",
+      "en": "nothing but, none other",
+      "ex": "努力の結果にほかならない",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "まさしく",
+      "read": "まさしく",
+      "zh": "確實",
+      "en": "certainly, exactly",
+      "ex": "まさしくその通り",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "よしんば",
+      "read": "よしんば",
+      "zh": "即使、縱使",
+      "en": "even if, suppose that",
+      "ex": "よしんば失敗しても",
+      "cat": "conj",
+      "level": "n1"
+    },
+    {
+      "jp": "あいにく",
+      "read": "あいにく",
+      "zh": "不湊巧",
+      "en": "unfortunately",
+      "ex": "あいにく席がない",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "うって変わって",
+      "read": "うってかわって",
+      "zh": "判若兩人",
+      "en": "completely changed",
+      "ex": "うって変わって冷たくなった",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "大いに",
+      "read": "おおいに",
+      "zh": "大大地、非常",
+      "en": "greatly, very much",
+      "ex": "大いに役立つ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "おそらく",
+      "read": "おそらく",
+      "zh": "大概",
+      "en": "probably, presumably",
+      "ex": "おそらく正しい",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "かねて",
+      "read": "かねて",
+      "zh": "從前、事先",
+      "en": "previously, in advance",
+      "ex": "かねてより準備する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "かわるがわる",
+      "read": "かわるがわる",
+      "zh": "輪流、交替",
+      "en": "alternately, in turns",
+      "ex": "かわるがわる話す",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "圧倒",
+      "read": "あっとう",
+      "zh": "壓倒",
+      "en": "overwhelm",
+      "ex": "圧倒的な強さ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "一貫性",
+      "read": "いっかんせい",
+      "zh": "一貫性",
+      "en": "consistency",
+      "ex": "一貫性を保つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "上下関係",
+      "read": "じょうげかんけい",
+      "zh": "上下關係",
+      "en": "hierarchical relationship",
+      "ex": "上下関係が厳しい",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "思い込み",
+      "read": "おもいこみ",
+      "zh": "先入為主",
+      "en": "preconception, assumption",
+      "ex": "思い込みを捨てる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "格差",
+      "read": "かくさ",
+      "zh": "差距",
+      "en": "gap, disparity",
+      "ex": "所得格差",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "過去形",
+      "read": "かこけい",
+      "zh": "過去時",
+      "en": "past tense",
+      "ex": "過去形で話す",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "活性化",
+      "read": "かっせいか",
+      "zh": "活化",
+      "en": "revitalization",
+      "ex": "地域を活性化する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "感受性",
+      "read": "かんじゅせい",
+      "zh": "感受性",
+      "en": "sensitivity, sensibility",
+      "ex": "豊かな感受性",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "慣性",
+      "read": "かんせい",
+      "zh": "慣性",
+      "en": "inertia",
+      "ex": "慣性に従う",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "義務感",
+      "read": "ぎむかん",
+      "zh": "義務感",
+      "en": "sense of duty",
+      "ex": "強い義務感",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "逆転",
+      "read": "ぎゃくてん",
+      "zh": "逆轉",
+      "en": "reversal",
+      "ex": "形勢が逆転する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "共通点",
+      "read": "きょうつうてん",
+      "zh": "共同點",
+      "en": "common point",
+      "ex": "共通点を探す",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "虚無感",
+      "read": "きょむかん",
+      "zh": "虛無感",
+      "en": "sense of emptiness",
+      "ex": "虚無感に悩む",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "口実",
+      "read": "こうじつ",
+      "zh": "藉口",
+      "en": "pretext, excuse",
+      "ex": "口実を作る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "個性",
+      "read": "こせい",
+      "zh": "個性",
+      "en": "individuality",
+      "ex": "豊かな個性",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "再考",
+      "read": "さいこう",
+      "zh": "再考",
+      "en": "reconsideration",
+      "ex": "計画を再考する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "差別化",
+      "read": "さべつか",
+      "zh": "差異化",
+      "en": "differentiation",
+      "ex": "商品の差別化",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "産物",
+      "read": "さんぶつ",
+      "zh": "產物",
+      "en": "product, result",
+      "ex": "努力の産物",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "自覚",
+      "read": "じかく",
+      "zh": "自覺",
+      "en": "self-awareness",
+      "ex": "責任を自覚する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "実績",
+      "read": "じっせき",
+      "zh": "實績",
+      "en": "track record",
+      "ex": "豊富な実績",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "主体性",
+      "read": "しゅたいせい",
+      "zh": "主體性",
+      "en": "subjectivity, initiative",
+      "ex": "主体性を持つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "守秘義務",
+      "read": "しゅひぎむ",
+      "zh": "保密義務",
+      "en": "confidentiality obligation",
+      "ex": "守秘義務を負う",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "順応",
+      "read": "じゅんのう",
+      "zh": "適應",
+      "en": "adaptation",
+      "ex": "環境に順応する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "消費者",
+      "read": "しょうひしゃ",
+      "zh": "消費者",
+      "en": "consumer",
+      "ex": "消費者の需要",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "進歩",
+      "read": "しんぽ",
+      "zh": "進步",
+      "en": "progress",
+      "ex": "科学の進歩",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "生産性",
+      "read": "せいさんせい",
+      "zh": "生產力",
+      "en": "productivity",
+      "ex": "生産性を上げる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "相乗効果",
+      "read": "そうじょうこうか",
+      "zh": "協同效應",
+      "en": "synergistic effect",
+      "ex": "相乗効果を生む",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "多様性",
+      "read": "たようせい",
+      "zh": "多樣性",
+      "en": "diversity",
+      "ex": "多様性を尊重する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "潜在能力",
+      "read": "せんざいのうりょく",
+      "zh": "潛在能力",
+      "en": "potential ability",
+      "ex": "潜在能力を引き出す",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "前進",
+      "read": "ぜんしん",
+      "zh": "前進",
+      "en": "progress, advance",
+      "ex": "着実に前進する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "創造性",
+      "read": "そうぞうせい",
+      "zh": "創造性",
+      "en": "creativity",
+      "ex": "高い創造性",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "対応策",
+      "read": "たいおうさく",
+      "zh": "應對措施",
+      "en": "countermeasure",
+      "ex": "対応策を講じる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "妥協点",
+      "read": "だきょうてん",
+      "zh": "妥協點",
+      "en": "compromise point",
+      "ex": "妥協点を見つける",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "第三者",
+      "read": "だいさんしゃ",
+      "zh": "第三者",
+      "en": "third party",
+      "ex": "第三者の意見",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "転機",
+      "read": "てんき",
+      "zh": "轉機",
+      "en": "turning point",
+      "ex": "人生の転機",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "道徳",
+      "read": "どうとく",
+      "zh": "道德",
+      "en": "morality",
+      "ex": "道徳的な問題",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "特権",
+      "read": "とっけん",
+      "zh": "特權",
+      "en": "privilege",
+      "ex": "特権を持つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "内訳",
+      "read": "うちわけ",
+      "zh": "明細",
+      "en": "breakdown, details",
+      "ex": "費用の内訳",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "人材",
+      "read": "じんざい",
+      "zh": "人才",
+      "en": "human resources, talent",
+      "ex": "優秀な人材",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "配分",
+      "read": "はいぶん",
+      "zh": "分配",
+      "en": "distribution, allocation",
+      "ex": "資源の配分",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "弊害",
+      "read": "へいがい",
+      "zh": "弊害",
+      "en": "harmful effect",
+      "ex": "過度な競争の弊害",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "抱負",
+      "read": "ほうふ",
+      "zh": "抱負",
+      "en": "aspiration, ambition",
+      "ex": "新年の抱負",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "本末転倒",
+      "read": "ほんまつてんとう",
+      "zh": "本末倒置",
+      "en": "putting the cart before the horse",
+      "ex": "本末転倒だ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "問い直す",
+      "read": "といなおす",
+      "zh": "重新審問",
+      "en": "to question again",
+      "ex": "価値を問い直す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "模範",
+      "read": "もはん",
+      "zh": "模範",
+      "en": "example, model",
+      "ex": "模範を示す",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "目指す",
+      "read": "めざす",
+      "zh": "目標、朝向",
+      "en": "to aim at, target",
+      "ex": "頂点を目指す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "優先順位",
+      "read": "ゆうせんじゅんい",
+      "zh": "優先順序",
+      "en": "priority order",
+      "ex": "優先順位をつける",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "抑圧",
+      "read": "よくあつ",
+      "zh": "壓制",
+      "en": "oppression, suppression",
+      "ex": "言論を抑圧する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "理念",
+      "read": "りねん",
+      "zh": "理念",
+      "en": "ideal, principle",
+      "ex": "教育理念",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "両立",
+      "read": "りょうりつ",
+      "zh": "兼顧",
+      "en": "compatibility, balance",
+      "ex": "仕事と家庭を両立する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "倫理観",
+      "read": "りんりかん",
+      "zh": "倫理觀",
+      "en": "ethical view",
+      "ex": "強い倫理観",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "論理的",
+      "read": "ろんりてき",
+      "zh": "邏輯的",
+      "en": "logical",
+      "ex": "論理的に考える",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "いわば",
+      "read": "いわば",
+      "zh": "換言之",
+      "en": "so to speak",
+      "ex": "いわば人生の縮図だ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "かつ",
+      "read": "かつ",
+      "zh": "而且、並且",
+      "en": "and, moreover",
+      "ex": "迅速かつ正確に",
+      "cat": "conj",
+      "level": "n1"
+    },
+    {
+      "jp": "換言すれば",
+      "read": "かんげんすれば",
+      "zh": "換言之",
+      "en": "in other words",
+      "ex": "換言すれば失敗だ",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "つまり",
+      "read": "つまり",
+      "zh": "也就是說",
+      "en": "in short, that is",
+      "ex": "つまり断られた",
+      "cat": "conj",
+      "level": "n1"
+    },
+    {
+      "jp": "ひるがえって",
+      "read": "ひるがえって",
+      "zh": "反觀",
+      "en": "turning to the other side",
+      "ex": "ひるがえって考えると",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "ひとえに",
+      "read": "ひとえに",
+      "zh": "全憑、只是",
+      "en": "solely, entirely",
+      "ex": "ひとえに努力の結果",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "敷衍する",
+      "read": "ふえんする",
+      "zh": "引申、詳述",
+      "en": "to elaborate, expand upon",
+      "ex": "論点を敷衍する",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "傍ら",
+      "read": "かたわら",
+      "zh": "旁邊、同時",
+      "en": "beside, while",
+      "ex": "仕事の傍ら",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "凝縮",
+      "read": "ぎょうしゅく",
+      "zh": "凝縮",
+      "en": "condensation",
+      "ex": "内容を凝縮する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "示唆",
+      "read": "しさ",
+      "zh": "暗示、提示",
+      "en": "suggestion, implication",
+      "ex": "解決策を示唆する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "打開",
+      "read": "だかい",
+      "zh": "打開局面",
+      "en": "breakthrough",
+      "ex": "局面を打開する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "大局",
+      "read": "たいきょく",
+      "zh": "大局",
+      "en": "overall situation",
+      "ex": "大局を見る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "反面",
+      "read": "はんめん",
+      "zh": "另一方面",
+      "en": "on the other hand",
+      "ex": "便利な反面",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "副作用",
+      "read": "ふくさよう",
+      "zh": "副作用",
+      "en": "side effect",
+      "ex": "薬の副作用",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "暗に",
+      "read": "あんに",
+      "zh": "暗地裡",
+      "en": "implicitly",
+      "ex": "暗に批判する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "折しも",
+      "read": "おりしも",
+      "zh": "恰逢",
+      "en": "just then, at that moment",
+      "ex": "折しも雨が降ってきた",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "所詮",
+      "read": "しょせん",
+      "zh": "說到底",
+      "en": "after all, in the end",
+      "ex": "所詮は無理だ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "むろん",
+      "read": "むろん",
+      "zh": "當然",
+      "en": "of course",
+      "ex": "むろん賛成だ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "いかんせん",
+      "read": "いかんせん",
+      "zh": "無奈",
+      "en": "unfortunately, regrettably",
+      "ex": "いかんせん時間が足りない",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "さておき",
+      "read": "さておき",
+      "zh": "暫且不談",
+      "en": "setting aside",
+      "ex": "それはさておき",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "そもそも",
+      "read": "そもそも",
+      "zh": "從一開始",
+      "en": "in the first place",
+      "ex": "そもそも間違いだ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "ともあれ",
+      "read": "ともあれ",
+      "zh": "不管怎樣",
+      "en": "anyway, at any rate",
+      "ex": "ともあれ試してみよう",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "ともかく",
+      "read": "ともかく",
+      "zh": "總而言之",
+      "en": "at any rate, anyway",
+      "ex": "ともかくやってみる",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "なにしろ",
+      "read": "なにしろ",
+      "zh": "畢竟、總之",
+      "en": "anyhow, after all",
+      "ex": "なにしろ急いでいる",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "にもかかわらず",
+      "read": "にもかかわらず",
+      "zh": "儘管",
+      "en": "despite",
+      "ex": "困難にもかかわらず",
+      "cat": "conj",
+      "level": "n1"
+    },
+    {
+      "jp": "看取る",
+      "read": "みとる",
+      "zh": "看出、看護",
+      "en": "to perceive, nurse",
+      "ex": "変化を看取る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "見失う",
+      "read": "みうしなう",
+      "zh": "看不見、迷失",
+      "en": "to lose sight of",
+      "ex": "目的を見失う",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "織り交ぜる",
+      "read": "おりまぜる",
+      "zh": "夾雜",
+      "en": "to interweave, mix in",
+      "ex": "例を織り交ぜる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "読み解く",
+      "read": "よみとく",
+      "zh": "解讀",
+      "en": "to decipher, read into",
+      "ex": "テキストを読み解く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "言及する",
+      "read": "げんきゅうする",
+      "zh": "提及",
+      "en": "to mention, refer to",
+      "ex": "問題に言及する",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "位置付ける",
+      "read": "いちづける",
+      "zh": "定位",
+      "en": "to position, define",
+      "ex": "歴史的に位置付ける",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "見出す",
+      "read": "みいだす",
+      "zh": "發現、找到",
+      "en": "to find, discover",
+      "ex": "意義を見出す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "問い掛ける",
+      "read": "といかける",
+      "zh": "提問、質問",
+      "en": "to question, ask",
+      "ex": "社会に問い掛ける",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "重ね合わせる",
+      "read": "かさねあわせる",
+      "zh": "重疊",
+      "en": "to overlap, superimpose",
+      "ex": "自分と重ね合わせる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "見直す",
+      "read": "みなおす",
+      "zh": "重新審視",
+      "en": "to reconsider",
+      "ex": "評価を見直す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "定義付ける",
+      "read": "ていぎづける",
+      "zh": "下定義",
+      "en": "to define",
+      "ex": "概念を定義付ける",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "描き出す",
+      "read": "えがきだす",
+      "zh": "描繪",
+      "en": "to depict, portray",
+      "ex": "人間像を描き出す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "打ち破る",
+      "read": "うちやぶる",
+      "zh": "打破",
+      "en": "to break through, shatter",
+      "ex": "固定観念を打ち破る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "呼び起こす",
+      "read": "よびおこす",
+      "zh": "喚起",
+      "en": "to evoke, awaken",
+      "ex": "記憶を呼び起こす",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "導き出す",
+      "read": "みちびきだす",
+      "zh": "推導",
+      "en": "to derive, lead to",
+      "ex": "結論を導き出す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "段取り",
+      "read": "だんどり",
+      "zh": "安排、程序",
+      "en": "arrangement, preparations",
+      "ex": "段取りを組む",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "手回し",
+      "read": "てまわし",
+      "zh": "事先安排",
+      "en": "advance arrangement",
+      "ex": "手回しよく準備する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "腰を据える",
+      "read": "こしをすえる",
+      "zh": "安心做、穩下來",
+      "en": "to settle down to",
+      "ex": "腰を据えて取り組む",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "腹を割る",
+      "read": "はらをわる",
+      "zh": "開誠佈公",
+      "en": "to speak frankly",
+      "ex": "腹を割って話す",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "気が置けない",
+      "read": "きがおけない",
+      "zh": "不見外",
+      "en": "not needing reserve",
+      "ex": "気が置けない仲間",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "根回し",
+      "read": "ねまわし",
+      "zh": "事先疏通",
+      "en": "behind-the-scenes arrangement",
+      "ex": "事前に根回しをする",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "折り紙付き",
+      "read": "おりがみつき",
+      "zh": "有保證的",
+      "en": "guaranteed, certified",
+      "ex": "折り紙付きの実力",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "骨が折れる",
+      "read": "ほねがおれる",
+      "zh": "費勁",
+      "en": "troublesome, hard work",
+      "ex": "骨が折れる仕事",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "水を差す",
+      "read": "みずをさす",
+      "zh": "潑冷水",
+      "en": "to dampen, put a damper on",
+      "ex": "成功に水を差す",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "目鼻がつく",
+      "read": "めはながつく",
+      "zh": "有眉目",
+      "en": "to take shape",
+      "ex": "計画に目鼻がついた",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "胸算用",
+      "read": "むなざんよう",
+      "zh": "心算、打如意算盤",
+      "en": "mental calculation",
+      "ex": "胸算用が外れる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "顔が利く",
+      "read": "かおがきく",
+      "zh": "有面子、有影響力",
+      "en": "to have influence",
+      "ex": "業界で顔が利く",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "頭を抱える",
+      "read": "あたまをかかえる",
+      "zh": "一籌莫展",
+      "en": "to be at one's wit's end",
+      "ex": "問題に頭を抱える",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "立て直す",
+      "read": "たてなおす",
+      "zh": "重整、重建",
+      "en": "to rebuild, reorganize",
+      "ex": "経営を立て直す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "追い打ちをかける",
+      "read": "おいうちをかける",
+      "zh": "雪上加霜",
+      "en": "to deal a further blow",
+      "ex": "不況に追い打ちをかける",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "言うまでもなく",
+      "read": "いうまでもなく",
+      "zh": "不用說",
+      "en": "needless to say",
+      "ex": "言うまでもなく重要だ",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "前述のように",
+      "read": "ぜんじゅつのように",
+      "zh": "如前所述",
+      "en": "as mentioned above",
+      "ex": "前述のように…",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "後述する",
+      "read": "こうじゅつする",
+      "zh": "後述",
+      "en": "to describe later",
+      "ex": "後述するが…",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "以上のことから",
+      "read": "いじょうのことから",
+      "zh": "由以上可知",
+      "en": "from the above",
+      "ex": "以上のことから結論する",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "踏まえた上で",
+      "read": "ふまえたうえで",
+      "zh": "在…基礎上",
+      "en": "based on, taking into account",
+      "ex": "現状を踏まえた上で",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "対照的に",
+      "read": "たいしょうてきに",
+      "zh": "對照之下",
+      "en": "in contrast",
+      "ex": "対照的に彼は…",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "一方では",
+      "read": "いっぽうでは",
+      "zh": "一方面",
+      "en": "on one hand",
+      "ex": "一方では賛成する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "またの機会に",
+      "read": "またのきかいに",
+      "zh": "改天",
+      "en": "on another occasion",
+      "ex": "またの機会に",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "現状維持",
+      "read": "げんじょういじ",
+      "zh": "維持現狀",
+      "en": "status quo",
+      "ex": "現状維持を望む",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "さらなる",
+      "read": "さらなる",
+      "zh": "更進一步的",
+      "en": "further, even more",
+      "ex": "さらなる発展",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "至急",
+      "read": "しきゅう",
+      "zh": "火速",
+      "en": "urgently",
+      "ex": "至急対応する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "次第に",
+      "read": "しだいに",
+      "zh": "漸漸",
+      "en": "gradually",
+      "ex": "次第に変化する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "相変わらず",
+      "read": "あいかわらず",
+      "zh": "依然如故",
+      "en": "as always, as usual",
+      "ex": "相変わらず忙しい",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "取り立てて",
+      "read": "とりたてて",
+      "zh": "特別",
+      "en": "especially, particularly",
+      "ex": "取り立てて問題ない",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "一層",
+      "read": "いっそう",
+      "zh": "更加",
+      "en": "even more, further",
+      "ex": "一層努力する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "ご尽力",
+      "read": "ごじんりょく",
+      "zh": "（敬）盡力",
+      "en": "your effort (honorific)",
+      "ex": "ご尽力に感謝する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "ご配慮",
+      "read": "ごはいりょ",
+      "zh": "（敬）關照",
+      "en": "your consideration (honorific)",
+      "ex": "ご配慮をいただく",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "お手数",
+      "read": "おてすう",
+      "zh": "麻煩您了",
+      "en": "trouble, bother",
+      "ex": "お手数をおかけします",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "恐縮ですが",
+      "read": "きょうしゅくですが",
+      "zh": "不好意思打擾",
+      "en": "I'm sorry to trouble you",
+      "ex": "恐縮ですがお願いします",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "ご指摘の通り",
+      "read": "ごしてきのとおり",
+      "zh": "如您所指",
+      "en": "as you pointed out",
+      "ex": "ご指摘の通りです",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "申し上げる",
+      "read": "もうしあげる",
+      "zh": "（謙）說",
+      "en": "to say (humble)",
+      "ex": "ご報告申し上げます",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "ご承知おき",
+      "read": "ごしょうちおき",
+      "zh": "請知悉",
+      "en": "please be aware",
+      "ex": "ご承知おきください",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "ご検討いただく",
+      "read": "ごけんとういただく",
+      "zh": "請您考慮",
+      "en": "please consider",
+      "ex": "ご検討いただけますか",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "お差し支えなければ",
+      "read": "おさしつかえなければ",
+      "zh": "如方便的話",
+      "en": "if it's no trouble",
+      "ex": "お差し支えなければ",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "まことに",
+      "read": "まことに",
+      "zh": "實在",
+      "en": "truly, sincerely",
+      "ex": "まことに恐れ入ります",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "環境負荷",
+      "read": "かんきょうふか",
+      "zh": "環境負荷",
+      "en": "environmental burden",
+      "ex": "環境負荷を減らす",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "生態系",
+      "read": "せいたいけい",
+      "zh": "生態系統",
+      "en": "ecosystem",
+      "ex": "生態系を守る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "温暖化",
+      "read": "おんだんか",
+      "zh": "暖化",
+      "en": "warming, global warming",
+      "ex": "地球温暖化",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "再生可能",
+      "read": "さいせいかのう",
+      "zh": "可再生",
+      "en": "renewable",
+      "ex": "再生可能エネルギー",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "生物多様性",
+      "read": "せいぶつたようせい",
+      "zh": "生物多樣性",
+      "en": "biodiversity",
+      "ex": "生物多様性を保護する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "廃棄物",
+      "read": "はいきぶつ",
+      "zh": "廢棄物",
+      "en": "waste, garbage",
+      "ex": "廃棄物を削減する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "循環型",
+      "read": "じゅんかんがた",
+      "zh": "循環型",
+      "en": "circular type",
+      "ex": "循環型社会",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "汚染",
+      "read": "おせん",
+      "zh": "污染",
+      "en": "pollution, contamination",
+      "ex": "大気汚染",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "世論",
+      "read": "せろん",
+      "zh": "輿論",
+      "en": "public opinion",
+      "ex": "世論調査",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "有権者",
+      "read": "ゆうけんしゃ",
+      "zh": "選舉人、有選舉權者",
+      "en": "voter, elector",
+      "ex": "有権者の支持",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "立法",
+      "read": "りっぽう",
+      "zh": "立法",
+      "en": "legislation",
+      "ex": "立法過程",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "司法",
+      "read": "しほう",
+      "zh": "司法",
+      "en": "judiciary",
+      "ex": "司法制度",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "行政",
+      "read": "ぎょうせい",
+      "zh": "行政",
+      "en": "administration",
+      "ex": "行政改革",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "条約",
+      "read": "じょうやく",
+      "zh": "條約",
+      "en": "treaty",
+      "ex": "国際条約",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "外交",
+      "read": "がいこう",
+      "zh": "外交",
+      "en": "diplomacy",
+      "ex": "外交政策",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "議会",
+      "read": "ぎかい",
+      "zh": "議會",
+      "en": "parliament, congress",
+      "ex": "議会で審議する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "少子化",
+      "read": "しょうしか",
+      "zh": "少子化",
+      "en": "declining birth rate",
+      "ex": "少子化対策",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "高齢化",
+      "read": "こうれいか",
+      "zh": "高齡化",
+      "en": "aging society",
+      "ex": "高齢化が進む",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "格差社会",
+      "read": "かくさしゃかい",
+      "zh": "貧富差距社會",
+      "en": "unequal society",
+      "ex": "格差社会の問題",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "社会保障",
+      "read": "しゃかいほしょう",
+      "zh": "社會保障",
+      "en": "social security",
+      "ex": "社会保障制度",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "景気",
+      "read": "けいき",
+      "zh": "景氣",
+      "en": "economic conditions",
+      "ex": "景気が回復する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "株価",
+      "read": "かぶか",
+      "zh": "股價",
+      "en": "stock price",
+      "ex": "株価が上昇する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "為替",
+      "read": "かわせ",
+      "zh": "外匯",
+      "en": "foreign exchange",
+      "ex": "為替レート",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "財政",
+      "read": "ざいせい",
+      "zh": "財政",
+      "en": "public finance",
+      "ex": "財政赤字",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "物価",
+      "read": "ぶっか",
+      "zh": "物價",
+      "en": "prices",
+      "ex": "物価が上がる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "需要",
+      "read": "じゅよう",
+      "zh": "需求",
+      "en": "demand",
+      "ex": "需要が増える",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "供給",
+      "read": "きょうきゅう",
+      "zh": "供給",
+      "en": "supply",
+      "ex": "供給が不足する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "赤字",
+      "read": "あかじ",
+      "zh": "赤字",
+      "en": "deficit",
+      "ex": "財政赤字を解消する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "黒字",
+      "read": "くろじ",
+      "zh": "黑字、盈餘",
+      "en": "surplus",
+      "ex": "黒字に転換する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "不況",
+      "read": "ふきょう",
+      "zh": "不景氣",
+      "en": "recession",
+      "ex": "不況が続く",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "芸術",
+      "read": "げいじゅつ",
+      "zh": "藝術",
+      "en": "art",
+      "ex": "芸術に親しむ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "文化財",
+      "read": "ぶんかざい",
+      "zh": "文化財",
+      "en": "cultural property",
+      "ex": "文化財を保護する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "継承",
+      "read": "けいしょう",
+      "zh": "繼承",
+      "en": "succession, inheritance",
+      "ex": "伝統を継承する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "情緒",
+      "read": "じょうちょ",
+      "zh": "情緒",
+      "en": "emotion, atmosphere",
+      "ex": "情緒豊かな表現",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "象徴",
+      "read": "しょうちょう",
+      "zh": "象徵",
+      "en": "symbol",
+      "ex": "平和の象徴",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "風潮",
+      "read": "ふうちょう",
+      "zh": "風潮",
+      "en": "trend, tendency",
+      "ex": "最近の風潮",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "流行",
+      "read": "りゅうこう",
+      "zh": "流行",
+      "en": "trend, fashion",
+      "ex": "流行に敏感だ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "伝統",
+      "read": "でんとう",
+      "zh": "傳統",
+      "en": "tradition",
+      "ex": "伝統を守る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "解析",
+      "read": "かいせき",
+      "zh": "解析",
+      "en": "analysis",
+      "ex": "データを解析する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "実証",
+      "read": "じっしょう",
+      "zh": "實證",
+      "en": "empirical proof",
+      "ex": "実証実験",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "仮説",
+      "read": "かせつ",
+      "zh": "假說",
+      "en": "hypothesis",
+      "ex": "仮説を立てる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "検証",
+      "read": "けんしょう",
+      "zh": "驗證",
+      "en": "verification",
+      "ex": "仮説を検証する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "因子",
+      "read": "いんし",
+      "zh": "因子",
+      "en": "factor",
+      "ex": "成功の因子",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "精度",
+      "read": "せいど",
+      "zh": "精確度",
+      "en": "accuracy, precision",
+      "ex": "高い精度",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "誤差",
+      "read": "ごさ",
+      "zh": "誤差",
+      "en": "error, margin",
+      "ex": "計測誤差",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "先端",
+      "read": "せんたん",
+      "zh": "尖端",
+      "en": "cutting edge",
+      "ex": "最先端技術",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "応用研究",
+      "read": "おうようけんきゅう",
+      "zh": "應用研究",
+      "en": "applied research",
+      "ex": "応用研究に取り組む",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "基礎研究",
+      "read": "きそけんきゅう",
+      "zh": "基礎研究",
+      "en": "basic research",
+      "ex": "基礎研究が重要だ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "予防",
+      "read": "よぼう",
+      "zh": "預防",
+      "en": "prevention",
+      "ex": "病気を予防する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "治療",
+      "read": "ちりょう",
+      "zh": "治療",
+      "en": "treatment, cure",
+      "ex": "早期治療が大切だ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "症状",
+      "read": "しょうじょう",
+      "zh": "症狀",
+      "en": "symptom",
+      "ex": "症状が改善する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "診断",
+      "read": "しんだん",
+      "zh": "診斷",
+      "en": "diagnosis",
+      "ex": "正確な診断",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "免疫",
+      "read": "めんえき",
+      "zh": "免疫",
+      "en": "immunity",
+      "ex": "免疫力を高める",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "感染",
+      "read": "かんせん",
+      "zh": "感染",
+      "en": "infection",
+      "ex": "感染を防ぐ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "慢性病",
+      "read": "まんせいびょう",
+      "zh": "慢性病",
+      "en": "chronic disease",
+      "ex": "慢性病の管理",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "育成",
+      "read": "いくせい",
+      "zh": "培育",
+      "en": "training, developing",
+      "ex": "人材を育成する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "指導力",
+      "read": "しどうりょく",
+      "zh": "指導能力",
+      "en": "leadership, guidance ability",
+      "ex": "優れた指導力",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "評価基準",
+      "read": "ひょうかきじゅん",
+      "zh": "評價標準",
+      "en": "evaluation criteria",
+      "ex": "評価基準を定める",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "主体的",
+      "read": "しゅたいてき",
+      "zh": "主動的",
+      "en": "proactive, self-directed",
+      "ex": "主体的に学ぶ",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "探究",
+      "read": "たんきゅう",
+      "zh": "探究",
+      "en": "inquiry, investigation",
+      "ex": "真理を探究する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "批判的思考",
+      "read": "ひはんてきしこう",
+      "zh": "批判性思維",
+      "en": "critical thinking",
+      "ex": "批判的思考を養う",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "生涯学習",
+      "read": "しょうがいがくしゅう",
+      "zh": "終身學習",
+      "en": "lifelong learning",
+      "ex": "生涯学習を続ける",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "学力",
+      "read": "がくりょく",
+      "zh": "學力",
+      "en": "academic ability",
+      "ex": "学力を向上させる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "理にかなう",
+      "read": "りにかなう",
+      "zh": "合乎道理",
+      "en": "to be reasonable",
+      "ex": "理にかなった判断",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "引き際",
+      "read": "ひきぎわ",
+      "zh": "隱退時機",
+      "en": "time to withdraw",
+      "ex": "引き際を知る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "二の足を踏む",
+      "read": "にのあしをふむ",
+      "zh": "猶豫不決",
+      "en": "to hesitate",
+      "ex": "踏み出しに二の足を踏む",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "眉をひそめる",
+      "read": "まゆをひそめる",
+      "zh": "皺眉",
+      "en": "to frown",
+      "ex": "行動に眉をひそめる",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "一丸となる",
+      "read": "いちがんとなる",
+      "zh": "上下一心",
+      "en": "to unite as one",
+      "ex": "一丸となって戦う",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "耳を傾ける",
+      "read": "みみをかたむける",
+      "zh": "側耳傾聽",
+      "en": "to lend an ear",
+      "ex": "意見に耳を傾ける",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "力を合わせる",
+      "read": "ちからをあわせる",
+      "zh": "齊心協力",
+      "en": "to join forces",
+      "ex": "力を合わせて解決する",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "手を尽くす",
+      "read": "てをつくす",
+      "zh": "想盡辦法",
+      "en": "to do all one can",
+      "ex": "手を尽くして探す",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "歯を食いしばる",
+      "read": "はをくいしばる",
+      "zh": "咬牙堅持",
+      "en": "to grit one's teeth",
+      "ex": "歯を食いしばって耐える",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "痛みを伴う",
+      "read": "いたみをともなう",
+      "zh": "伴隨痛苦",
+      "en": "to involve pain",
+      "ex": "改革は痛みを伴う",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "赤裸々",
+      "read": "せきらら",
+      "zh": "赤裸裸",
+      "en": "frank, naked truth",
+      "ex": "赤裸々に告白する",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "一喜一憂",
+      "read": "いっきいちゆう",
+      "zh": "忽喜忽憂",
+      "en": "elated and dejected by turns",
+      "ex": "成績に一喜一憂する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "一筋縄",
+      "read": "ひとすじなわ",
+      "zh": "一成不變",
+      "en": "ordinary method",
+      "ex": "一筋縄ではいかない",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "烏合の衆",
+      "read": "うごうのしゅう",
+      "zh": "烏合之眾",
+      "en": "rabble, disorganized crowd",
+      "ex": "烏合の衆にすぎない",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "紆余曲折",
+      "read": "うよきょくせつ",
+      "zh": "迂迴曲折",
+      "en": "twists and turns",
+      "ex": "紆余曲折を経て",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "暗中模索",
+      "read": "あんちゅうもさく",
+      "zh": "暗中摸索",
+      "en": "groping in the dark",
+      "ex": "暗中模索の状態",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "因循姑息",
+      "read": "いんじゅんこそく",
+      "zh": "因循苟且",
+      "en": "following convention sloppily",
+      "ex": "因循姑息な態度",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "有名無実",
+      "read": "ゆうめいむじつ",
+      "zh": "有名無實",
+      "en": "nominal only",
+      "ex": "有名無実の制度",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "百害あって一利なし",
+      "read": "ひゃくがいあっていちりなし",
+      "zh": "百害無一利",
+      "en": "all harm, no benefit",
+      "ex": "喫煙は百害あって一利なし",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "玉石混交",
+      "read": "ぎょくせきこんこう",
+      "zh": "玉石混雜",
+      "en": "good and bad mixed together",
+      "ex": "玉石混交の情報",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "付和雷同",
+      "read": "ふわらいどう",
+      "zh": "隨聲附和",
+      "en": "following others blindly",
+      "ex": "付和雷同する人",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "四面楚歌",
+      "read": "しめんそか",
+      "zh": "四面楚歌",
+      "en": "surrounded by enemies",
+      "ex": "四面楚歌の状況",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "喜怒哀楽",
+      "read": "きどあいらく",
+      "zh": "喜怒哀樂",
+      "en": "human emotions",
+      "ex": "喜怒哀楽を表す",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "日進月歩",
+      "read": "にっしんげっぽ",
+      "zh": "日新月異",
+      "en": "rapid progress",
+      "ex": "日進月歩の技術",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "森羅万象",
+      "read": "しんらばんしょう",
+      "zh": "宇宙萬象",
+      "en": "all things in nature",
+      "ex": "森羅万象を観察する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "臥薪嘗胆",
+      "read": "がしんしょうたん",
+      "zh": "臥薪嘗膽",
+      "en": "enduring hardship for revenge",
+      "ex": "臥薪嘗胆の精神",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "切磋琢磨",
+      "read": "せっさたくま",
+      "zh": "切磋琢磨",
+      "en": "mutual improvement",
+      "ex": "切磋琢磨して成長する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "絶体絶命",
+      "read": "ぜったいぜつめい",
+      "zh": "絕體絕命",
+      "en": "desperate situation",
+      "ex": "絶体絶命の危機",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "以心伝心",
+      "read": "いしんでんしん",
+      "zh": "心心相印",
+      "en": "telepathy, tacit understanding",
+      "ex": "以心伝心で通じ合う",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "自画自賛",
+      "read": "じがじさん",
+      "zh": "自吹自擂",
+      "en": "self-praise",
+      "ex": "自画自賛ばかりする",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "大器晩成",
+      "read": "たいきばんせい",
+      "zh": "大器晚成",
+      "en": "great talent matures slowly",
+      "ex": "大器晩成型の人物",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "不言実行",
+      "read": "ふげんじっこう",
+      "zh": "默默實行",
+      "en": "action without words",
+      "ex": "不言実行の人",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "言行一致",
+      "read": "げんこういっち",
+      "zh": "言行一致",
+      "en": "consistency of word and deed",
+      "ex": "言行一致を心がける",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "精進",
+      "read": "しょうじん",
+      "zh": "精進、努力",
+      "en": "devotion, diligence",
+      "ex": "精進して腕を磨く",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "心機一転",
+      "read": "しんきいってん",
+      "zh": "心機一轉",
+      "en": "fresh start",
+      "ex": "心機一転して頑張る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "竹馬の友",
+      "read": "ちくばのとも",
+      "zh": "竹馬之友",
+      "en": "childhood friend",
+      "ex": "竹馬の友と再会する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "蛍雪の功",
+      "read": "けいせつのこう",
+      "zh": "螢雪之功",
+      "en": "hard-won knowledge",
+      "ex": "蛍雪の功を積む",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "天衣無縫",
+      "read": "てんいむほう",
+      "zh": "天衣無縫",
+      "en": "perfect, flawless",
+      "ex": "天衣無縫な性格",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "あてはまる",
+      "read": "あてはまる",
+      "zh": "適用、符合",
+      "en": "to apply, fit",
+      "ex": "条件にあてはまる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "打ち合わせる",
+      "read": "うちあわせる",
+      "zh": "事先商量",
+      "en": "to make arrangements",
+      "ex": "事前に打ち合わせる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "受け止める",
+      "read": "うけとめる",
+      "zh": "接受、承受",
+      "en": "to accept, catch",
+      "ex": "批判を受け止める",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "追い求める",
+      "read": "おいもとめる",
+      "zh": "追求",
+      "en": "to pursue",
+      "ex": "理想を追い求める",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "思い知らせる",
+      "read": "おもいしらせる",
+      "zh": "讓人明白",
+      "en": "to make realize",
+      "ex": "現実を思い知らせる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "かみ合う",
+      "read": "かみあう",
+      "zh": "咬合、配合",
+      "en": "to mesh, fit together",
+      "ex": "議論がかみ合わない",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "組み合わせる",
+      "read": "くみあわせる",
+      "zh": "組合",
+      "en": "to combine",
+      "ex": "色を組み合わせる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "差し置く",
+      "read": "さしおく",
+      "zh": "置之不理",
+      "en": "to set aside",
+      "ex": "他を差し置いて",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "取り除く",
+      "read": "とりのぞく",
+      "zh": "排除",
+      "en": "to remove",
+      "ex": "障害を取り除く",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "受け継ぐ",
+      "read": "うけつぐ",
+      "zh": "繼承",
+      "en": "to inherit, succeed",
+      "ex": "伝統を受け継ぐ",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "立ち止まる",
+      "read": "たちどまる",
+      "zh": "停下來",
+      "en": "to stop, pause",
+      "ex": "考えるために立ち止まる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "歩み寄る",
+      "read": "あゆみよる",
+      "zh": "妥協、接近",
+      "en": "to compromise, approach",
+      "ex": "互いに歩み寄る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "言い表す",
+      "read": "いいあらわす",
+      "zh": "表達",
+      "en": "to express in words",
+      "ex": "気持ちを言い表す",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "使い分ける",
+      "read": "つかいわける",
+      "zh": "分別使用",
+      "en": "to use properly/separately",
+      "ex": "言葉を使い分ける",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "割り当てる",
+      "read": "わりあてる",
+      "zh": "分配",
+      "en": "to allot, assign",
+      "ex": "役割を割り当てる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "積み上げる",
+      "read": "つみあげる",
+      "zh": "堆積",
+      "en": "to pile up",
+      "ex": "実績を積み上げる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "言い聞かせる",
+      "read": "いいきかせる",
+      "zh": "勸說",
+      "en": "to persuade, tell",
+      "ex": "子供に言い聞かせる",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "引き受ける",
+      "read": "ひきうける",
+      "zh": "承擔",
+      "en": "to undertake, take on",
+      "ex": "責任を引き受ける",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "断ち切る",
+      "read": "たちきる",
+      "zh": "切斷",
+      "en": "to cut off, sever",
+      "ex": "悪習を断ち切る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "言い張る",
+      "read": "いいはる",
+      "zh": "堅持主張",
+      "en": "to insist, maintain",
+      "ex": "無実を言い張る",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "きめ細かい",
+      "read": "きめこまかい",
+      "zh": "細膩",
+      "en": "fine, detailed",
+      "ex": "きめ細かいサービス",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "根強い",
+      "read": "ねづよい",
+      "zh": "根深蒂固",
+      "en": "deep-rooted, persistent",
+      "ex": "根強い偏見",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "歯がゆい",
+      "read": "はがゆい",
+      "zh": "焦急",
+      "en": "frustrating, vexing",
+      "ex": "歯がゆい思い",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "手厚い",
+      "read": "てあつい",
+      "zh": "厚待",
+      "en": "warm, generous",
+      "ex": "手厚いサポート",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "はかない",
+      "read": "はかない",
+      "zh": "短暫",
+      "en": "fleeting, transient",
+      "ex": "はかない命",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "危うい",
+      "read": "あやうい",
+      "zh": "危險",
+      "en": "dangerous, uncertain",
+      "ex": "危うい状況",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "もろい",
+      "read": "もろい",
+      "zh": "脆弱",
+      "en": "fragile, brittle",
+      "ex": "もろい心",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "ずる賢い",
+      "read": "ずるがしこい",
+      "zh": "狡猾",
+      "en": "cunning, sly",
+      "ex": "ずる賢いやり方",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "重々しい",
+      "read": "おもおもしい",
+      "zh": "莊重",
+      "en": "solemn, grave",
+      "ex": "重々しい雰囲気",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "おぼつかない",
+      "read": "おぼつかない",
+      "zh": "不確定、靠不住",
+      "en": "uncertain, unreliable",
+      "ex": "成功はおぼつかない",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "大まか",
+      "read": "おおまか",
+      "zh": "大概",
+      "en": "rough, approximate",
+      "ex": "大まかな計画",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "やり手",
+      "read": "やりて",
+      "zh": "能幹的人",
+      "en": "capable person",
+      "ex": "やり手のビジネスマン",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "打算的",
+      "read": "ださんてき",
+      "zh": "算計的",
+      "en": "calculating, self-interested",
+      "ex": "打算的な行動",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "気まぐれ",
+      "read": "きまぐれ",
+      "zh": "任性",
+      "en": "whimsical, capricious",
+      "ex": "気まぐれな人",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "意地悪",
+      "read": "いじわる",
+      "zh": "刁難",
+      "en": "mean, spiteful",
+      "ex": "意地悪な質問",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "大らか",
+      "read": "おおらか",
+      "zh": "開朗",
+      "en": "broad-minded, easy-going",
+      "ex": "大らかな性格",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "さばさば",
+      "read": "さばさば",
+      "zh": "爽快",
+      "en": "refreshed, straightforward",
+      "ex": "さばさばした人",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "几帳面",
+      "read": "きちょうめん",
+      "zh": "一絲不苟",
+      "en": "methodical, careful",
+      "ex": "几帳面な人",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "のんびり",
+      "read": "のんびり",
+      "zh": "悠閒",
+      "en": "carefree, leisurely",
+      "ex": "のんびりした性格",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "道理",
+      "read": "どうり",
+      "zh": "道理",
+      "en": "reason, principle",
+      "ex": "道理にかなう",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "真相",
+      "read": "しんそう",
+      "zh": "真相",
+      "en": "truth, facts",
+      "ex": "事件の真相",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "実情",
+      "read": "じつじょう",
+      "zh": "實情",
+      "en": "actual state",
+      "ex": "実情を知る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "素養",
+      "read": "そよう",
+      "zh": "素養",
+      "en": "education, refinement",
+      "ex": "豊かな素養",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "感触",
+      "read": "かんしょく",
+      "zh": "感觸",
+      "en": "touch, feel",
+      "ex": "良い感触を得る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "余韻",
+      "read": "よいん",
+      "zh": "餘韻",
+      "en": "lingering memory",
+      "ex": "余韻に浸る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "陰り",
+      "read": "かげり",
+      "zh": "陰影",
+      "en": "shadow, gloom",
+      "ex": "陰りが見える",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "拠り所",
+      "read": "よりどころ",
+      "zh": "依靠",
+      "en": "basis, support",
+      "ex": "心の拠り所",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "兆し",
+      "read": "きざし",
+      "zh": "徵兆",
+      "en": "sign, omen",
+      "ex": "回復の兆し",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "手応え",
+      "read": "てごたえ",
+      "zh": "反應、成效",
+      "en": "response, result",
+      "ex": "手応えを感じる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "見通し",
+      "read": "みとおし",
+      "zh": "展望",
+      "en": "outlook, forecast",
+      "ex": "明るい見通し",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "潮目",
+      "read": "しおめ",
+      "zh": "轉機",
+      "en": "turning point",
+      "ex": "潮目が変わる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "岐路",
+      "read": "きろ",
+      "zh": "岐路、十字路",
+      "en": "crossroads",
+      "ex": "人生の岐路",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "手がかり",
+      "read": "てがかり",
+      "zh": "線索",
+      "en": "clue, lead",
+      "ex": "事件の手がかり",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "足がかり",
+      "read": "あしがかり",
+      "zh": "立足點",
+      "en": "foothold",
+      "ex": "成功への足がかり",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "取っ掛かり",
+      "read": "とっかかり",
+      "zh": "入手處",
+      "en": "starting point",
+      "ex": "取っ掛かりを探す",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "心得",
+      "read": "こころえ",
+      "zh": "心得",
+      "en": "knowledge, understanding",
+      "ex": "基本的な心得",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "処世術",
+      "read": "しょせいじゅつ",
+      "zh": "處世術",
+      "en": "art of getting along",
+      "ex": "巧みな処世術",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "机上の空論",
+      "read": "きじょうのくうろん",
+      "zh": "紙上談兵",
+      "en": "armchair theory",
+      "ex": "机上の空論にすぎない",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "落とし所",
+      "read": "おとしどころ",
+      "zh": "妥協點",
+      "en": "compromise, resolution",
+      "ex": "落とし所を探る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "腕前",
+      "read": "うでまえ",
+      "zh": "技術、本領",
+      "en": "skill, ability",
+      "ex": "腕前を発揮する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "ひとまず",
+      "read": "ひとまず",
+      "zh": "暫且",
+      "en": "for now, first of all",
+      "ex": "ひとまず休もう",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "ひたすら",
+      "read": "ひたすら",
+      "zh": "一心一意",
+      "en": "earnestly, wholeheartedly",
+      "ex": "ひたすら努力する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "改めて",
+      "read": "あらためて",
+      "zh": "重新",
+      "en": "again, anew",
+      "ex": "改めて検討する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "本来",
+      "read": "ほんらい",
+      "zh": "本來",
+      "en": "originally, by nature",
+      "ex": "本来あるべき姿",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "なおかつ",
+      "read": "なおかつ",
+      "zh": "而且還",
+      "en": "and moreover",
+      "ex": "効率的で、なおかつ安い",
+      "cat": "conj",
+      "level": "n1"
+    },
+    {
+      "jp": "少なくとも",
+      "read": "すくなくとも",
+      "zh": "至少",
+      "en": "at least",
+      "ex": "少なくとも三日かかる",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "単に",
+      "read": "たんに",
+      "zh": "僅僅、只是",
+      "en": "simply, merely",
+      "ex": "単に知らなかった",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "あえて言えば",
+      "read": "あえていえば",
+      "zh": "如果一定要說",
+      "en": "if forced to say",
+      "ex": "あえて言えば失敗だ",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "つまるところ",
+      "read": "つまるところ",
+      "zh": "說到底",
+      "en": "in the end, ultimately",
+      "ex": "つまるところ同じだ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "結局のところ",
+      "read": "けっきょくのところ",
+      "zh": "終歸",
+      "en": "when all is said",
+      "ex": "結局のところ無意味",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "せっかく",
+      "read": "せっかく",
+      "zh": "難得、特意",
+      "en": "with great effort",
+      "ex": "せっかくの機会",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "なぜかというと",
+      "read": "なぜかというと",
+      "zh": "原因在於",
+      "en": "the reason is",
+      "ex": "なぜかというと…",
+      "cat": "conj",
+      "level": "n1"
+    },
+    {
+      "jp": "それゆえ",
+      "read": "それゆえ",
+      "zh": "因此",
+      "en": "therefore",
+      "ex": "それゆえ慎重に",
+      "cat": "conj",
+      "level": "n1"
+    },
+    {
+      "jp": "したがって",
+      "read": "したがって",
+      "zh": "因此",
+      "en": "therefore, consequently",
+      "ex": "したがって反対する",
+      "cat": "conj",
+      "level": "n1"
+    },
+    {
+      "jp": "あるいは",
+      "read": "あるいは",
+      "zh": "或是",
+      "en": "or, alternatively",
+      "ex": "あるいは別の方法",
+      "cat": "conj",
+      "level": "n1"
+    },
+    {
+      "jp": "いずれにせよ",
+      "read": "いずれにせよ",
+      "zh": "不管怎樣",
+      "en": "either way, anyway",
+      "ex": "いずれにせよ対応する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "先だって",
+      "read": "さきだって",
+      "zh": "在此之前",
+      "en": "before, previously",
+      "ex": "先だってお伝えした",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "つねに",
+      "read": "つねに",
+      "zh": "經常",
+      "en": "always",
+      "ex": "つねに準備する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "とりあえず",
+      "read": "とりあえず",
+      "zh": "先、暫時",
+      "en": "for the time being",
+      "ex": "とりあえず試す",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "業績",
+      "read": "ぎょうせき",
+      "zh": "業績",
+      "en": "business results",
+      "ex": "業績を改善する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "収益",
+      "read": "しゅうえき",
+      "zh": "收益",
+      "en": "profit, revenue",
+      "ex": "収益を上げる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "経営戦略",
+      "read": "けいえいせんりゃく",
+      "zh": "經營策略",
+      "en": "management strategy",
+      "ex": "経営戦略を立てる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "市場占有率",
+      "read": "しじょうせんゆうりつ",
+      "zh": "市佔率",
+      "en": "market share",
+      "ex": "市場占有率を高める",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "顧客満足度",
+      "read": "こきゃくまんぞくど",
+      "zh": "顧客滿意度",
+      "en": "customer satisfaction",
+      "ex": "顧客満足度を上げる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "品質管理",
+      "read": "ひんしつかんり",
+      "zh": "品質管理",
+      "en": "quality control",
+      "ex": "品質管理を徹底する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "コスト削減",
+      "read": "こすとさくげん",
+      "zh": "降低成本",
+      "en": "cost reduction",
+      "ex": "コスト削減を図る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "意思決定",
+      "read": "いしけってい",
+      "zh": "決策",
+      "en": "decision-making",
+      "ex": "迅速な意思決定",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "情報開示",
+      "read": "じょうほうかいじ",
+      "zh": "資訊公開",
+      "en": "information disclosure",
+      "ex": "情報開示を求める",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "透明性",
+      "read": "とうめいせい",
+      "zh": "透明度",
+      "en": "transparency",
+      "ex": "透明性を確保する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "内部告発",
+      "read": "ないぶこくはつ",
+      "zh": "內部揭發",
+      "en": "whistleblowing",
+      "ex": "内部告発をする",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "コンプライアンス",
+      "read": "こんぷらいあんす",
+      "zh": "法遵",
+      "en": "compliance",
+      "ex": "コンプライアンスを守る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "ステークホルダー",
+      "read": "すてーくほるだー",
+      "zh": "利益相關者",
+      "en": "stakeholder",
+      "ex": "ステークホルダーへの説明",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "マネジメント",
+      "read": "まねじめんと",
+      "zh": "管理",
+      "en": "management",
+      "ex": "適切なマネジメント",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "エビデンス",
+      "read": "えびでんす",
+      "zh": "證據",
+      "en": "evidence",
+      "ex": "エビデンスに基づく",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "虚栄心",
+      "read": "きょえいしん",
+      "zh": "虛榮心",
+      "en": "vanity",
+      "ex": "虚栄心が強い",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "嫉妬",
+      "read": "しっと",
+      "zh": "嫉妒",
+      "en": "jealousy",
+      "ex": "嫉妬を感じる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "憧れ",
+      "read": "あこがれ",
+      "zh": "憧憬",
+      "en": "longing, aspiration",
+      "ex": "憧れの職業",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "孤独感",
+      "read": "こどくかん",
+      "zh": "孤獨感",
+      "en": "sense of loneliness",
+      "ex": "孤独感を感じる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "使命感",
+      "read": "しめいかん",
+      "zh": "使命感",
+      "en": "sense of mission",
+      "ex": "強い使命感",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "達成感",
+      "read": "たっせいかん",
+      "zh": "成就感",
+      "en": "sense of achievement",
+      "ex": "達成感を得る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "充足感",
+      "read": "じゅうそくかん",
+      "zh": "充實感",
+      "en": "sense of fulfillment",
+      "ex": "充足感を覚える",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "危機意識",
+      "read": "ききいしき",
+      "zh": "危機意識",
+      "en": "crisis awareness",
+      "ex": "危機意識が低い",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "帰属意識",
+      "read": "きぞくいしき",
+      "zh": "歸屬感",
+      "en": "sense of belonging",
+      "ex": "帰属意識を持つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "自己肯定感",
+      "read": "じここうていかん",
+      "zh": "自我肯定感",
+      "en": "self-affirmation",
+      "ex": "自己肯定感を高める",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "喪失感",
+      "read": "そうしつかん",
+      "zh": "失落感",
+      "en": "sense of loss",
+      "ex": "大きな喪失感",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "焦り",
+      "read": "あせり",
+      "zh": "焦急",
+      "en": "impatience, anxiety",
+      "ex": "焦りを感じる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "後悔",
+      "read": "こうかい",
+      "zh": "後悔",
+      "en": "regret",
+      "ex": "後悔しない選択",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "葛藤",
+      "read": "かっとう",
+      "zh": "葛藤、衝突",
+      "en": "conflict, inner struggle",
+      "ex": "内面の葛藤",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "劣等感",
+      "read": "れっとうかん",
+      "zh": "自卑感",
+      "en": "inferiority complex",
+      "ex": "劣等感を抱く",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "優越感",
+      "read": "ゆうえつかん",
+      "zh": "優越感",
+      "en": "superiority complex",
+      "ex": "優越感に浸る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "罪悪感",
+      "read": "ざいあくかん",
+      "zh": "罪惡感",
+      "en": "guilty conscience",
+      "ex": "罪悪感を感じる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "義理",
+      "read": "ぎり",
+      "zh": "義理、情義",
+      "en": "duty, obligation",
+      "ex": "義理を果たす",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "面目",
+      "read": "めんぼく",
+      "zh": "面子",
+      "en": "face, honor",
+      "ex": "面目を保つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "体裁",
+      "read": "ていさい",
+      "zh": "體面",
+      "en": "appearance, decency",
+      "ex": "体裁を気にする",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "奔走",
+      "read": "ほんそう",
+      "zh": "奔走",
+      "en": "rushing about",
+      "ex": "解決のために奔走する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "画策",
+      "read": "かくさく",
+      "zh": "策劃",
+      "en": "planning, scheming",
+      "ex": "秘かに画策する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "模倣",
+      "read": "もほう",
+      "zh": "模仿",
+      "en": "imitation",
+      "ex": "芸術の模倣",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "斡旋",
+      "read": "あっせん",
+      "zh": "斡旋",
+      "en": "mediation, arrangement",
+      "ex": "就職を斡旋する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "援護",
+      "read": "えんご",
+      "zh": "援護",
+      "en": "support, cover",
+      "ex": "味方を援護する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "鼓舞",
+      "read": "こぶ",
+      "zh": "鼓舞",
+      "en": "inspiration, encouragement",
+      "ex": "チームを鼓舞する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "傾倒",
+      "read": "けいとう",
+      "zh": "傾倒",
+      "en": "devotion, enthusiasm",
+      "ex": "音楽に傾倒する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "肯定",
+      "read": "こうてい",
+      "zh": "肯定",
+      "en": "affirmation",
+      "ex": "考えを肯定する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "否定",
+      "read": "ひてい",
+      "zh": "否定",
+      "en": "denial, negation",
+      "ex": "全てを否定する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "脱却",
+      "read": "だっきゃく",
+      "zh": "擺脫",
+      "en": "escape from, break away",
+      "ex": "従来の概念を脱却する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "遂行",
+      "read": "すいこう",
+      "zh": "執行",
+      "en": "execution, carrying out",
+      "ex": "任務を遂行する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "履行",
+      "read": "りこう",
+      "zh": "履行",
+      "en": "fulfillment, execution",
+      "ex": "義務を履行する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "放棄",
+      "read": "ほうき",
+      "zh": "放棄",
+      "en": "abandonment",
+      "ex": "権利を放棄する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "貢献",
+      "read": "こうけん",
+      "zh": "貢獻",
+      "en": "contribution",
+      "ex": "社会に貢献する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "献身",
+      "read": "けんしん",
+      "zh": "獻身",
+      "en": "devotion, dedication",
+      "ex": "献身的な姿勢",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "執行",
+      "read": "しっこう",
+      "zh": "執行",
+      "en": "execution, enforcement",
+      "ex": "法律を執行する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "牽引",
+      "read": "けんいん",
+      "zh": "牽引",
+      "en": "leading, pulling",
+      "ex": "経済を牽引する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "提言",
+      "read": "ていげん",
+      "zh": "提言",
+      "en": "recommendation, proposal",
+      "ex": "政策提言をする",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "勧告",
+      "read": "かんこく",
+      "zh": "勸告",
+      "en": "advice, recommendation",
+      "ex": "医師の勧告",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "警告",
+      "read": "けいこく",
+      "zh": "警告",
+      "en": "warning",
+      "ex": "危険を警告する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "浮沈",
+      "read": "ふちん",
+      "zh": "浮沉",
+      "en": "ups and downs",
+      "ex": "会社の浮沈を決める",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "勃興",
+      "read": "ぼっこう",
+      "zh": "勃興",
+      "en": "rise, emergence",
+      "ex": "新勢力の勃興",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "没落",
+      "read": "ぼつらく",
+      "zh": "沒落",
+      "en": "decline, ruin",
+      "ex": "名家の没落",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "変遷",
+      "read": "へんせん",
+      "zh": "變遷",
+      "en": "change, transition",
+      "ex": "時代の変遷",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "盛衰",
+      "read": "せいすい",
+      "zh": "盛衰",
+      "en": "rise and fall",
+      "ex": "国家の盛衰",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "趨勢",
+      "read": "すうせい",
+      "zh": "趨勢",
+      "en": "trend, tendency",
+      "ex": "時代の趨勢",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "帰趨",
+      "read": "きすう",
+      "zh": "歸趨",
+      "en": "ultimate result",
+      "ex": "情勢の帰趨",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "機微",
+      "read": "きび",
+      "zh": "微妙之處",
+      "en": "subtleties",
+      "ex": "人情の機微",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "逸話",
+      "read": "いつわ",
+      "zh": "逸話",
+      "en": "anecdote",
+      "ex": "有名な逸話",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "史観",
+      "read": "しかん",
+      "zh": "史觀",
+      "en": "view of history",
+      "ex": "独自の史観",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "慣行",
+      "read": "かんこう",
+      "zh": "慣行",
+      "en": "customary practice",
+      "ex": "長年の慣行",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "旧弊",
+      "read": "きゅうへい",
+      "zh": "舊習",
+      "en": "old customs",
+      "ex": "旧弊を打破する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "因襲",
+      "read": "いんしゅう",
+      "zh": "因襲",
+      "en": "convention, tradition",
+      "ex": "因襲にとらわれる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "革新",
+      "read": "かくしん",
+      "zh": "革新",
+      "en": "innovation, reform",
+      "ex": "革新的な技術",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "保守",
+      "read": "ほしゅ",
+      "zh": "保守",
+      "en": "conservatism",
+      "ex": "保守的な考え",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "急進",
+      "read": "きゅうしん",
+      "zh": "急進",
+      "en": "radicalism",
+      "ex": "急進的な改革",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "穏健",
+      "read": "おんけん",
+      "zh": "穩健",
+      "en": "moderate",
+      "ex": "穏健な立場",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "過激",
+      "read": "かげき",
+      "zh": "過激",
+      "en": "radical, extreme",
+      "ex": "過激な主張",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "折衷",
+      "read": "せっちゅう",
+      "zh": "折中",
+      "en": "compromise, eclecticism",
+      "ex": "折衷案",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "両極端",
+      "read": "りょうきょくたん",
+      "zh": "兩個極端",
+      "en": "two extremes",
+      "ex": "両極端を避ける",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "偏向",
+      "read": "へんこう",
+      "zh": "偏向",
+      "en": "bias, deviation",
+      "ex": "報道が偏向する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "中立",
+      "read": "ちゅうりつ",
+      "zh": "中立",
+      "en": "neutrality",
+      "ex": "中立的な立場",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "客観",
+      "read": "きゃっかん",
+      "zh": "客觀",
+      "en": "objectivity",
+      "ex": "客観的に判断する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "主観",
+      "read": "しゅかん",
+      "zh": "主觀",
+      "en": "subjectivity",
+      "ex": "主観的な意見",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "恣意的",
+      "read": "しいてき",
+      "zh": "任意的",
+      "en": "arbitrary",
+      "ex": "恣意的な判断",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "恣意",
+      "read": "しい",
+      "zh": "任意",
+      "en": "arbitrariness",
+      "ex": "恣意に流れる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "慎重",
+      "read": "しんちょう",
+      "zh": "謹慎",
+      "en": "cautious, careful",
+      "ex": "慎重に進める",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "大局的",
+      "read": "たいきょくてき",
+      "zh": "從大局看",
+      "en": "from a macro perspective",
+      "ex": "大局的に判断する",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "腑に落ちない",
+      "read": "ふにおちない",
+      "zh": "無法理解",
+      "en": "cannot accept, puzzling",
+      "ex": "腑に落ちない説明",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "的を射る",
+      "read": "まとをいる",
+      "zh": "說到點上",
+      "en": "to hit the mark",
+      "ex": "的を射た指摘",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "一石を投じる",
+      "read": "いっせきをとうじる",
+      "zh": "激起波瀾",
+      "en": "to cause a stir",
+      "ex": "議論に一石を投じる",
+      "cat": "exp",
+      "level": "n1"
+    },
+    {
+      "jp": "刃向かう",
+      "read": "はむかう",
+      "zh": "對抗",
+      "en": "to oppose, resist",
+      "ex": "権力に刃向かう",
+      "cat": "verb",
+      "level": "n1"
+    },
+    {
+      "jp": "足踏み",
+      "read": "あしぶみ",
+      "zh": "踏步不前",
+      "en": "marking time, stagnation",
+      "ex": "交渉が足踏みする",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "先手",
+      "read": "せんて",
+      "zh": "先機",
+      "en": "initiative, first move",
+      "ex": "先手を打つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "後手",
+      "read": "ごて",
+      "zh": "落後一步",
+      "en": "reactive position",
+      "ex": "後手に回る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "手打ち",
+      "read": "てうち",
+      "zh": "和解、達成協議",
+      "en": "settlement, agreement",
+      "ex": "手打ちをする",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "矢面",
+      "read": "やおもて",
+      "zh": "首當其衝",
+      "en": "brunt of attack",
+      "ex": "矢面に立つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "旗振り役",
+      "read": "はたふりやく",
+      "zh": "領頭人",
+      "en": "standard bearer, leader",
+      "ex": "旗振り役を担う",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "後ろ盾",
+      "read": "うしろだて",
+      "zh": "後盾",
+      "en": "backer, supporter",
+      "ex": "強力な後ろ盾",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "先陣",
+      "read": "せんじん",
+      "zh": "先鋒",
+      "en": "vanguard",
+      "ex": "先陣を切る",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "軋轢",
+      "read": "あつれき",
+      "zh": "摩擦",
+      "en": "friction, conflict",
+      "ex": "軋轢が生じる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "確執",
+      "read": "かくしつ",
+      "zh": "不和",
+      "en": "discord, rift",
+      "ex": "確執が深まる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "決裂",
+      "read": "けつれつ",
+      "zh": "決裂",
+      "en": "breakdown, rupture",
+      "ex": "交渉が決裂する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "妥結",
+      "read": "だけつ",
+      "zh": "達成協議",
+      "en": "agreement, settlement",
+      "ex": "交渉が妥結する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "漸次",
+      "read": "ぜんじ",
+      "zh": "逐漸",
+      "en": "gradually",
+      "ex": "漸次改善する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "逐次",
+      "read": "ちくじ",
+      "zh": "逐一",
+      "en": "successively",
+      "ex": "逐次報告する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "随時",
+      "read": "ずいじ",
+      "zh": "隨時",
+      "en": "at any time",
+      "ex": "随時受付中",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "即座に",
+      "read": "そくざに",
+      "zh": "立即",
+      "en": "immediately",
+      "ex": "即座に対応する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "かつがつ",
+      "read": "かつがつ",
+      "zh": "剛剛好",
+      "en": "barely, just enough",
+      "ex": "かつがつ間に合う",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "もれなく",
+      "read": "もれなく",
+      "zh": "無一遺漏",
+      "en": "without exception",
+      "ex": "もれなくプレゼント",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "絶えず",
+      "read": "たえず",
+      "zh": "不斷地",
+      "en": "constantly",
+      "ex": "絶えず努力する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "依然として",
+      "read": "いぜんとして",
+      "zh": "依然",
+      "en": "still, as before",
+      "ex": "依然として問題がある",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "軒並み",
+      "read": "のきなみ",
+      "zh": "一律、普遍",
+      "en": "uniformly, across the board",
+      "ex": "価格が軒並み上昇",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "こぞって",
+      "read": "こぞって",
+      "zh": "全體、一致",
+      "en": "all together, unanimously",
+      "ex": "こぞって参加する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "先んじて",
+      "read": "さきんじて",
+      "zh": "搶先",
+      "en": "ahead of others",
+      "ex": "先んじて準備する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "相当程度",
+      "read": "そうとうていど",
+      "zh": "相當程度",
+      "en": "to a considerable degree",
+      "ex": "相当程度改善した",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "並行して",
+      "read": "へいこうして",
+      "zh": "並行",
+      "en": "in parallel",
+      "ex": "並行して作業する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "概ね",
+      "read": "おおむね",
+      "zh": "大體上",
+      "en": "generally, mostly",
+      "ex": "概ね順調だ",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "等しく",
+      "read": "ひとしく",
+      "zh": "同等",
+      "en": "equally",
+      "ex": "等しく扱う",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "遺憾なく",
+      "read": "いかんなく",
+      "zh": "充分地",
+      "en": "to the fullest",
+      "ex": "力を遺憾なく発揮する",
+      "cat": "adv",
+      "level": "n1"
+    },
+    {
+      "jp": "総体的",
+      "read": "そうたいてき",
+      "zh": "整體上",
+      "en": "overall, as a whole",
+      "ex": "総体的に見ると",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "普遍的",
+      "read": "ふへんてき",
+      "zh": "普遍的",
+      "en": "universal",
+      "ex": "普遍的な価値",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "画一的",
+      "read": "かくいつてき",
+      "zh": "劃一",
+      "en": "uniform, standardized",
+      "ex": "画一的な教育",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "恒常的",
+      "read": "こうじょうてき",
+      "zh": "恒常的",
+      "en": "constant, permanent",
+      "ex": "恒常的な問題",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "潜在的",
+      "read": "せんざいてき",
+      "zh": "潛在的",
+      "en": "potential, latent",
+      "ex": "潜在的なリスク",
+      "cat": "adj",
+      "level": "n1"
+    },
+    {
+      "jp": "顕在化",
+      "read": "けんざいか",
+      "zh": "顯在化",
+      "en": "becoming apparent",
+      "ex": "問題が顕在化する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "即応",
+      "read": "そくおう",
+      "zh": "即時應對",
+      "en": "immediate response",
+      "ex": "状況に即応する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "柔軟性",
+      "read": "じゅうなんせい",
+      "zh": "靈活性",
+      "en": "flexibility",
+      "ex": "高い柔軟性",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "一体感",
+      "read": "いったいかん",
+      "zh": "一體感",
+      "en": "sense of unity",
+      "ex": "一体感を持つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "臨場感",
+      "read": "りんじょうかん",
+      "zh": "臨場感",
+      "en": "sense of reality",
+      "ex": "臨場感あふれる映像",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "既成概念",
+      "read": "きせいがいねん",
+      "zh": "既成觀念",
+      "en": "preconceived idea",
+      "ex": "既成概念を壊す",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "固定観念",
+      "read": "こていかんねん",
+      "zh": "固定觀念",
+      "en": "fixed idea, stereotype",
+      "ex": "固定観念にとらわれる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "先入観",
+      "read": "せんにゅうかん",
+      "zh": "先入觀",
+      "en": "preconception",
+      "ex": "先入観を持たない",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "世界観",
+      "read": "せかいかん",
+      "zh": "世界觀",
+      "en": "world view",
+      "ex": "独自の世界観",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "価値観",
+      "read": "かちかん",
+      "zh": "價值觀",
+      "en": "value system",
+      "ex": "価値観が違う",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "人生観",
+      "read": "じんせいかん",
+      "zh": "人生觀",
+      "en": "outlook on life",
+      "ex": "人生観が変わる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "職業観",
+      "read": "しょくぎょうかん",
+      "zh": "職業觀",
+      "en": "attitude to work",
+      "ex": "職業観を持つ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "自然観",
+      "read": "しぜんかん",
+      "zh": "自然觀",
+      "en": "view of nature",
+      "ex": "日本の自然観",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "死生観",
+      "read": "しせいかん",
+      "zh": "生死觀",
+      "en": "view of life and death",
+      "ex": "独自の死生観",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "協議",
+      "read": "きょうぎ",
+      "zh": "協議",
+      "en": "discussion, conference",
+      "ex": "関係者と協議する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "具申",
+      "read": "ぐしん",
+      "zh": "具申",
+      "en": "report, proposal to superior",
+      "ex": "上司に具申する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "答申",
+      "read": "とうしん",
+      "zh": "答申",
+      "en": "report, recommendations",
+      "ex": "委員会が答申する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "諮問",
+      "read": "しもん",
+      "zh": "諮問",
+      "en": "consultation, inquiry",
+      "ex": "専門委員会に諮問する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "勧奨",
+      "read": "かんしょう",
+      "zh": "勸獎",
+      "en": "recommendation, encouragement",
+      "ex": "早期退職を勧奨する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "嘆願",
+      "read": "たんがん",
+      "zh": "懇求",
+      "en": "petition, appeal",
+      "ex": "釈放を嘆願する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "陳情",
+      "read": "ちんじょう",
+      "zh": "陳情",
+      "en": "petition, appeal",
+      "ex": "住民が陳情する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "抗弁",
+      "read": "こうべん",
+      "zh": "抗辯",
+      "en": "protest, defense",
+      "ex": "不当と抗弁する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "弁明",
+      "read": "べんめい",
+      "zh": "辯明",
+      "en": "justification, defense",
+      "ex": "自分の行動を弁明する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "弁護",
+      "read": "べんご",
+      "zh": "辯護",
+      "en": "defense, advocacy",
+      "ex": "容疑者を弁護する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "告訴",
+      "read": "こくそ",
+      "zh": "告訴",
+      "en": "accusation, lawsuit",
+      "ex": "名誉毀損で告訴する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "起訴",
+      "read": "きそ",
+      "zh": "起訴",
+      "en": "indictment, prosecution",
+      "ex": "容疑者を起訴する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "審判",
+      "read": "しんぱん",
+      "zh": "審判",
+      "en": "judgment, umpire",
+      "ex": "公正な審判",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "判例",
+      "read": "はんれい",
+      "zh": "判例",
+      "en": "precedent",
+      "ex": "判例を参照する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "法廷",
+      "read": "ほうてい",
+      "zh": "法庭",
+      "en": "court of law",
+      "ex": "法廷で証言する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "供述",
+      "read": "きょうじゅつ",
+      "zh": "供述",
+      "en": "testimony, statement",
+      "ex": "供述を変える",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "証言",
+      "read": "しょうげん",
+      "zh": "證言",
+      "en": "testimony",
+      "ex": "目撃者の証言",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "自白",
+      "read": "じはく",
+      "zh": "自白",
+      "en": "confession",
+      "ex": "容疑者が自白する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "潔白",
+      "read": "けっぱく",
+      "zh": "清白",
+      "en": "innocence",
+      "ex": "潔白を証明する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "冤罪",
+      "read": "えんざい",
+      "zh": "冤罪",
+      "en": "false charge",
+      "ex": "冤罪を晴らす",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "有罪",
+      "read": "ゆうざい",
+      "zh": "有罪",
+      "en": "guilty",
+      "ex": "有罪判決",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "無罪",
+      "read": "むざい",
+      "zh": "無罪",
+      "en": "not guilty",
+      "ex": "無罪が確定する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "刑罰",
+      "read": "けいばつ",
+      "zh": "刑罰",
+      "en": "punishment, penalty",
+      "ex": "厳しい刑罰",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "執行猶予",
+      "read": "しっこうゆうよ",
+      "zh": "緩刑",
+      "en": "suspended sentence",
+      "ex": "執行猶予付き判決",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "仮釈放",
+      "read": "かりしゃくほう",
+      "zh": "假釋",
+      "en": "parole",
+      "ex": "仮釈放が認められる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "再犯",
+      "read": "さいはん",
+      "zh": "再犯",
+      "en": "repeat offense",
+      "ex": "再犯を防ぐ",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "常習犯",
+      "read": "じょうしゅうはん",
+      "zh": "慣犯",
+      "en": "habitual offender",
+      "ex": "常習犯として逮捕",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "摘発",
+      "read": "てきはつ",
+      "zh": "揭發",
+      "en": "exposure, crackdown",
+      "ex": "不正を摘発する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "取り締まり",
+      "read": "とりしまり",
+      "zh": "取締",
+      "en": "crackdown, enforcement",
+      "ex": "飲酒運転の取り締まり",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "自衛",
+      "read": "じえい",
+      "zh": "自衛",
+      "en": "self-defense",
+      "ex": "自衛のための行動",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "抑止力",
+      "read": "よくしりょく",
+      "zh": "遏制力",
+      "en": "deterrent",
+      "ex": "核の抑止力",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "安全保障",
+      "read": "あんぜんほしょう",
+      "zh": "安全保障",
+      "en": "security",
+      "ex": "国家安全保障",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "主権",
+      "read": "しゅけん",
+      "zh": "主權",
+      "en": "sovereignty",
+      "ex": "国家主権",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "領土",
+      "read": "りょうど",
+      "zh": "領土",
+      "en": "territory",
+      "ex": "領土問題",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "植民地",
+      "read": "しょくみんち",
+      "zh": "殖民地",
+      "en": "colony",
+      "ex": "植民地から独立する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "覇権",
+      "read": "はけん",
+      "zh": "霸權",
+      "en": "hegemony",
+      "ex": "覇権を争う",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "同盟",
+      "read": "どうめい",
+      "zh": "同盟",
+      "en": "alliance",
+      "ex": "軍事同盟",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "協定",
+      "read": "きょうてい",
+      "zh": "協定",
+      "en": "agreement, pact",
+      "ex": "二国間協定",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "貿易摩擦",
+      "read": "ぼうえきまさつ",
+      "zh": "貿易摩擦",
+      "en": "trade friction",
+      "ex": "貿易摩擦が生じる",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "輸出入",
+      "read": "ゆしゅつにゅう",
+      "zh": "進出口",
+      "en": "imports and exports",
+      "ex": "輸出入が増加する",
+      "cat": "noun",
+      "level": "n1"
+    },
+    {
+      "jp": "関税",
+      "read": "かんぜい",
+      "zh": "關稅",
+      "en": "tariff, customs duty",
+      "ex": "関税を引き上げる",
+      "cat": "noun",
+      "level": "n1"
+    }
+  ],
+  "grammar": []
+}
